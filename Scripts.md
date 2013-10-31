@@ -1,6 +1,6 @@
 All of the scripts used to run calculations and aggregations on the data are found in the [**scripts**](https://github.com/alexandersimoes/dataviva/tree/scripts) branch of the main repository.
 
-##<a name="raw" href="#wiki-raw">#</a> Raw Data
+#<a name="raw" href="#wiki-raw">#</a> Raw Data
 Your working environment will need to have a DATA_DIR environment variable that points to a directory on your machine where the raw data is located. This is also the directory where the final calculated data will be output. The data directory that you specify needs to have a specific folder for each dataset you would like to use, along with files that follow a specific naming convention. Our scripts currently support the following datasets:
 
 <table>
@@ -30,7 +30,7 @@ Your working environment will need to have a DATA_DIR environment variable that 
 
 The files you provide can be either compressed (zip, gzip, or bzip2) or uncompressed.
 
-##<a name="scripts" href="#wiki-scripts">#</a> Running the Scripts
+#<a name="scripts" href="#wiki-scripts">#</a> Running the Scripts
 From your environment shell, you can run any specific step you would like with one easy line. Here, we'll run the first step for RAIS, for the year 2002:
 
 ```bash
@@ -47,7 +47,7 @@ Again, change "secex" to the dataset you would like to use, and "2008" to the ye
 
 >**NOTE:** All scripts MUST be run in order by step number and year (growth calculations use previous year data).
 
-##<a name="mysql" href="#wiki-mysql">#</a> Importing to MySQL
+#<a name="mysql" href="#wiki-mysql">#</a> Importing to MySQL
 When you have run all of the required steps for a given year, you can then either manually import the appropriate .tsv file that was generated into the database, or you can run the following bash script:
 
 ```
@@ -56,10 +56,10 @@ bash scripts/rais/import_sql.sh 2009 ybp
 
 This script will import the final calculated RAIS data for 2009 into the "rais_ybp" table.
 
-##<a name="rais" href="#wiki-rais">#</a> RAIS Calculations
+#<a name="rais" href="#wiki-rais">#</a> RAIS Calculations
 
 
-###<a name="rais1" href="#wiki-rais1">#</a> Step 1 - Aggregate
+##<a name="rais1" href="#wiki-rais1">#</a> Step 1 - Aggregate
 >**Filename:** step_1_aggregate.py
 
 The first step is to take the raw data file, clean it, and aggregate it to the following levels:
@@ -91,7 +91,7 @@ The first step is to take the raw data file, clean it, and aggregate it to the f
 
 This outputs our first usable file, which everything else is based on: **ybio.tsv**
 
-###<a name="rais2" href="#wiki-rais2">#</a> Step 2 - Disaggregate
+##<a name="rais2" href="#wiki-rais2">#</a> Step 2 - Disaggregate
 >**Filename:** step_2_disaggregate.py
 
 Input: **ybio.tsv**
@@ -102,7 +102,7 @@ By disaggregating the data to different tables, we can dramatically improve quer
 
 Output: **ybo.tsv**, **ybi.tsv**, **yio.tsv**, **yo.tsv**, **yi.tsv**, **yb.tsv**
 
-###<a name="rais3" href="#wiki-rais3">#</a> Step 3 - Recommended Employees
+##<a name="rais3" href="#wiki-rais3">#</a> Step 3 - Recommended Employees
 >**Filename:** step_3_required.py
 
 Inputs: **ybio.tsv**, **ybi.tsv**
@@ -111,7 +111,7 @@ We now calculate the recommended number of employees for each location-indsutry-
 
 Output: **ybio_required.tsv**
 
-###<a name="rais4" href="#wiki-rais4">#</a> Step 4 - Importance
+##<a name="rais4" href="#wiki-rais4">#</a> Step 4 - Importance
 >**Filename:** step_4_importance.py
 
 Inputs: **ybio.tsv**, **yio.tsv**
@@ -120,7 +120,7 @@ Next, we calculate how unique an occupation is in each industry that it is prese
 
 Output: **yio_importance.tsv**
 
-###<a name="rais5" href="#wiki-rais5">#</a> Step 5 - Diversity
+##<a name="rais5" href="#wiki-rais5">#</a> Step 5 - Diversity
 >**Filename:** step_5_diversity.py
 
 Inputs: **ybi.tsv**, **ybo.tsv**, **yio.tsv**
@@ -129,7 +129,7 @@ For each index, we can calculate the Diversity and Effective Diversity of itself
 
 Outputs: **yb_diversity.tsv**, **yi_diversity.tsv**, **yo_diversity.tsv**
 
-###<a name="rais6" href="#wiki-rais6">#</a> Step 6 - RCA, Distance, and Opportunity Gain
+##<a name="rais6" href="#wiki-rais6">#</a> Step 6 - RCA, Distance, and Opportunity Gain
 >**Filename:** step_6_rca_dist_opp.py
 
 Input: **ybi.tsv**
@@ -138,7 +138,7 @@ Now, we calculate RCA, Distance, and Opportunity Gain for each location-industry
 
 Output: **ybi_rcas_dist_opp.tsv**
 
-###<a name="rais7" href="#wiki-rais7">#</a> Step 7 - Growth
+##<a name="rais7" href="#wiki-rais7">#</a> Step 7 - Growth
 >**Filename:** step_7_growth.py
 
 Inputs: **ybio_requred.tsv**, **ybo.tsv**, **ybi_rcas_dist_opp.tsv**, **yio_importance.tsv**, **yo_diversity.tsv**, **yi_diversity.tsv**, **yb_diversity.tsv**
@@ -150,9 +150,9 @@ Remember, this step requires the previous years data to run the calculations, if
 Outputs: **ybio_requred_growth.tsv**, **ybo_growth.tsv**, **ybi_rcas_dist_opp_growth.tsv**, **yio_importance_growth.tsv**, **yo_diversity_growth.tsv**, **yi_diversity_growth.tsv**, **yb_diversity_growth.tsv**
 
 
-##<a name="secex" href="#wiki-secex">#</a> SECEX Calculations
+#<a name="secex" href="#wiki-secex">#</a> SECEX Calculations
 
-###<a name="secex1" href="#wiki-secex1">#</a> Step 1 - Aggregate
+##<a name="secex1" href="#wiki-secex1">#</a> Step 1 - Aggregate
 >**Filename:** step_1_aggregate.py
 
 The first step is to take the raw data file, clean it, and aggregate it to the following levels:
@@ -184,7 +184,7 @@ The first step is to take the raw data file, clean it, and aggregate it to the f
 
 This outputs our first usable file, which everything else is based on: **ybpw.tsv**
 
-###<a name="secex2" href="#wiki-secex2">#</a> Step 2 - Disaggregate
+##<a name="secex2" href="#wiki-secex2">#</a> Step 2 - Disaggregate
 >**Filename:** step_2_disaggregate.py
 
 Input: **ybpw.tsv**
@@ -195,7 +195,7 @@ By disaggregating the data to different tables, we can dramatically improve quer
 
 Outputs: **ybw.tsv**, **ybp.tsv**, **ypw.tsv**, **yw.tsv**, **yp.tsv**, **yb.tsv**
 
-###<a name="secex3" href="#wiki-secex3">#</a> Step 3 - PCI and International ECI
+##<a name="secex3" href="#wiki-secex3">#</a> Step 3 - PCI and International ECI
 >**Filename:** step_3_pci_wld_eci.py
 
 Inputs: **yp.tsv**, **yw.tsv**, **comtrade_ecis.tsv**, **comtrade_pcis.tsv**
@@ -206,7 +206,7 @@ These values were calculated by the team from [The Observatory of Economic Compl
 
 Outputs: **yp_pcis.tsv**, **yw_ecis.tsv**
 
-###<a name="secex4" href="#wiki-secex4">#</a> Step 4 - Domestic ECI
+##<a name="secex4" href="#wiki-secex4">#</a> Step 4 - Domestic ECI
 >**Filename:** step_4_eci.py
 
 Inputs: **yp_pcis.tsv**, **yb.tsv**, **ybp.tsv**
@@ -215,7 +215,7 @@ Next, we calculate ECI values for each location.
 
 Output: **yb_ecis.tsv**
 
-###<a name="secex5" href="#wiki-secex5">#</a> Step 5 - Diversity
+##<a name="secex5" href="#wiki-secex5">#</a> Step 5 - Diversity
 >**Filename:** step_5_diversity.py
 
 Inputs: **ybp.tsv**, **ybw.tsv**, **ypw.tsv**, **yb_ecis.tsv**, **yp_pcis.tsv**, **yw_ecis.tsv**
@@ -224,7 +224,7 @@ For each index, we can calculate the Diversity and Effective Diversity of itself
 
 Outputs: **yb_ecis_diversity.tsv**, **yp_pcis_diversity.tsv**, **yw_ecis_diversity.tsv**
 
-###<a name="secex6" href="#wiki-secex6">#</a> Step 6 - International RCA for Brazil
+##<a name="secex6" href="#wiki-secex6">#</a> Step 6 - International RCA for Brazil
 >**Filename:** step_6_yp_rca.py
 
 Inputs: **yp_pcis_diversity.tsv**, **comtrade_ypw.tsv**
@@ -233,7 +233,7 @@ Here, we bring in the International RCA of Brazil for each product from the COMT
 
 Output: **yp_pcis_diversity_rca.tsv**
 
-###<a name="secex7" href="#wiki-secex7">#</a> Step 7 - RCA, Distance, and Opportunity Gain
+##<a name="secex7" href="#wiki-secex7">#</a> Step 7 - RCA, Distance, and Opportunity Gain
 >**Filename:** step_7_ybp_rdo.py
 
 Input: **ybp.tsv**, **yp_pcis_diversity_rca.tsv**
@@ -242,7 +242,7 @@ Now, we calculate RCA, Distance, and Opportunity Gain for each location-industry
 
 Output: **ybp_rcas_dist_opp.tsv**
 
-###<a name="secex8" href="#wiki-secex8">#</a> Step 8 - Growth
+##<a name="secex8" href="#wiki-secex8">#</a> Step 8 - Growth
 >**Filename:** step_8_growth.py
 
 Inputs: **ybpw.tsv**, **ybw.tsv**, **ybp_rcas_dist_opp.tsv**, **ypw.tsv**, **yw_ecis_diversity.tsv**, **yp_pcis_diversity.tsv**, **yb_ecis_diversity.tsv**
