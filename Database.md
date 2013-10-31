@@ -181,15 +181,15 @@ The following variables are available in every RAIS table.
 
 ###Calculations
 
-|table|rca|distance|opp_gain|required|importance|isic_diversity|isic_diversity_eff|cbo_diversity|cbo_diversity_eff|
-|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|rais_ybio||||**X**||**X**|**X**|**X**|**X**|
-|rais_ybi|**X**|**X**|**X**|||||||
-|rais_ybo||||||||||
-|rais_yio|||||**X**|||||
-|rais_yb||||||||||
-|rais_yi||||||||**X**|**X**|
-|rais_yo||||||**X**|**X**|||
+|table|rca|distance|opp_gain|required|importance|isic_diversity|isic_diversity_eff|cbo_diversity|cbo_diversity_eff|bra_diversity|bra_diversity_eff|
+|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|rais_ybio||||**X**||||||||
+|rais_ybi|**X**|**X**|**X**|||||||||
+|rais_ybo||||||||||||
+|rais_yio|||||**X**|||||||
+|rais_yb||||||**X**|**X**|**X**|**X**|||
+|rais_yi||||||||**X**|**X**|**X**|**X**|
+|rais_yo||||||**X**|**X**|||**X**|**X**|
 
 ##<a name="secex" href="#wiki-secex">#</a> SECEX
 
@@ -216,12 +216,12 @@ The following variables are available in every SECEX table.
 |rais_yw|**X**|||**X**|
 
 ###Calculations
-|table|rca|rca_wld|distance|distance_wld|opp_gain|opp_gain_wld|eci|pci|hs_diversity|hs_diversity_eff|wld_diversity|wld_diversity_eff|
-|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|rais_ybpw|||||||||||||
-|rais_ybp|**X**|**X**|**X**|**X**|**X**|**X**|||||||
-|rais_ybw|||||||||||||
-|rais_ypw|||||||||||||
-|rais_yb|||||||**X**||**X**|**X**|**X**|**X**|
-|rais_yp||||||||**X**|||**X**|**X**|
-|rais_yw|||||||**X**||**X**|**X**|||
+|table|rca|rca_wld|distance|distance_wld|opp_gain|opp_gain_wld|eci|pci|hs_diversity|hs_diversity_eff|wld_diversity|wld_diversity_eff|bra_diversity|bra_diversity_eff|
+|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|rais_ybpw|||||||||||||||
+|rais_ybp|**X**|**X**|**X**|**X**|**X**|**X**|||||||||
+|rais_ybw|||||||||||||||
+|rais_ypw|||||||||||||||
+|rais_yb|||||||**X**||**X**|**X**|**X**|**X**|||
+|rais_yp||**X**||||||**X**|||**X**|**X**|**X**|**X**|
+|rais_yw|||||||**X**||**X**|**X**|||**X**|**X**|
