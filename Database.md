@@ -170,7 +170,7 @@ The following variables are available in every RAIS table.
 ###Disaggregate Keys
 
 |table|year|bra_id|isic_id|cbo_id|
-|---|---|---|---|---|
+|---|:-:|:-:|:-:|:-:|
 |rais_ybio|**X**|**X**|**X**|**X**|
 |rais_ybi|**X**|**X**|**X**||
 |rais_ybo|**X**|**X**||**X**|
@@ -206,7 +206,7 @@ The following variables are available in every SECEX table.
 
 ###Disaggregate Keys
 |table|year|bra_id|hs_id|wld_id|
-|---|---|---|---|---|
+|---|:-:|:-:|:-:|:-:|
 |rais_ybpw|**X**|**X**|**X**|**X**|
 |rais_ybp|**X**|**X**|**X**||
 |rais_ybw|**X**|**X**||**X**|
