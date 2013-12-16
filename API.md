@@ -155,3 +155,127 @@ http://dataviva.info/rais/2012/mg.show.8/all/2211/
 ```html
 http://dataviva.info/rais/2012/mg.show.8/r9000/2211/
 ```
+
+#<a name="rais-examples" href="#secex-examples">#</a> Secex Examples
+
+###Exports of Location
+|Year|Location|Product|Trade Partner|
+|---|---|---|---|
+|<a href="#data-year">year</a>|<a href="#data-bra">bra_id</a>|<font color="#D14">show</font>|<font color="#1e347b">all</font>|
+
+**Example**: Exports of Minas Gerais (2012)
+
+|Year|Location|Product|Trade Partner|
+|---|---|---|---|
+|2012|mg|<font color="#D14">show</font>|<font color="#1e347b">all</font>|
+
+```html
+http://dataviva.info/rais/2012/mg/show.6/all/
+```
+
+
+###Exports of Location to Trade Partner
+|Year|Location|Product|Trade Partner|
+|---|---|---|---|
+|<a href="#data-year">year</a>|<a href="#data-bra">bra_id</a>|<font color="#D14">show</font>|<a href="#data-wld">wld_id</a>|
+
+**Example**: Exports of Minas Gerais to China (2012)
+
+|Year|Location|Product|Trade Partner|
+|---|---|---|---|
+|2012|mg|<font color="#D14">show</font>|aschn|
+
+```html
+http://dataviva.info/rais/2012/mg/show.6/aschn/
+```
+
+
+###Export Destinations of Location
+|Year|Location|Product|Trade Partner|
+|---|---|---|---|
+|<a href="#data-year">year</a>|<a href="#data-bra">bra_id</a>|<font color="#1e347b">all</font>|<font color="#D14">show</font>|
+
+**Example**: Export Destinations of Minas Gerais (2012)
+
+|Year|Location|Product|Trade Partner|
+|---|---|---|---|
+|2012|mg|<font color="#1e347b">all</font>|<font color="#D14">show</font>|
+
+```html
+http://dataviva.info/rais/2012/mg/all/show.5/
+```
+
+###Export Destinations of Product from a Location
+|Year|Location|Product|Trade Partner|
+|---|---|---|---|
+|<a href="#data-year">year</a>|<a href="#data-bra">bra_id</a>|<a href="#data-hs">hs_id</a>|<font color="#D14">show</font>|
+
+**Example**: Export Destinations of Cars from Minas Gerais (2012)
+
+|Year|Location|Product|Trade Partner|
+|---|---|---|---|
+|2012|mg|178703|<font color="#D14">show</font>|
+
+```html
+http://dataviva.info/rais/2012/mg/178703/show.5/
+```
+
+###Exports of Location Showing Locations
+|Year|Location|Product|Trade Partner|
+|---|---|---|---|
+|<a href="#data-year">year</a>|<font color="#D14">show</font>|<font color="#1e347b">all</font>|<font color="#1e347b">all</font>|
+
+**Example**: Export Destinations of Cars from Minas Gerais (2012)
+
+|Year|Location|Product|Trade Partner|
+|---|---|---|---|
+|2012|mg.show.8|<font color="#1e347b">all</font>|<font color="#1e347b">all</font>|
+
+```html
+http://dataviva.info/rais/2012/show.mg.8/all/all/
+```
+
+###Exports of Product by Locations
+|Year|Location|Product|Trade Partner|
+|---|---|---|---|
+|<a href="#data-year">year</a>|<font color="#D14">show</font>|<a href="#data-hs">hs_id</a>|<font color="#1e347b">all</font>|
+
+**Example**: Municipalities in Minas Gerais that export Cars (2012)
+
+|Year|Location|Product|Trade Partner|
+|---|---|---|---|
+|2012|mg.show.8|178703|<font color="#1e347b">all</font>|
+
+```html
+http://dataviva.info/rais/2012/show.mg.8/178703/all/
+```
+
+###Locations that Export to Destination
+|Year|Location|Product|Trade Partner|
+|---|---|---|---|
+|<a href="#data-year">year</a>|<font color="#D14">show</font>|<font color="#1e347b">all</font>|<a href="#data-wld">wld_id</a>|
+
+**Example**: Municipalities in Minas Gerais that export to China (2012)
+
+|Year|Location|Product|Trade Partner|
+|---|---|---|---|
+|2012|mg.show.8|<font color="#1e347b">all</font>|aschn|
+
+```html
+http://dataviva.info/rais/2012/show.mg.8/all/aschn/
+```
+
+###Locations that Export Product to Destination
+|Year|Location|Product|Trade Partner|
+|---|---|---|---|
+|<a href="#data-year">year</a>|<font color="#D14">show</font>|<a href="#data-hs">hs_id</a>|<a href="#data-wld">wld_id</a>|
+
+**Example**: Municipalities in Minas Gerais that export Cars to China (201
+
+|Year|Location|Product|Trade Partner|
+|---|---|---|---|
+|2012|mg.show.8|178703|aschn|
+
+```html
+http://dataviva.info/rais/2012/show.mg.8/178703/aschn/
+```
