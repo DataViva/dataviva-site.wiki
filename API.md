@@ -162,7 +162,7 @@ http://dataviva.info/rais/2012/mg.show.8/all/2211/
 http://dataviva.info/rais/2012/mg.show.8/r9000/2211/
 ```
 
-#<a name="rais-examples" href="#secex-examples">#</a> Secex Examples
+#<a name="secex-examples" href="#secex-examples">#</a> Secex Examples
 
 ###Exports of Location
 |Year|Location|Product|Trade Partner|
