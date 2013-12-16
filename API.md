@@ -18,10 +18,10 @@ http://dataviva.info/secex/YEAR/LOCATION/PRODUCT/DESTINATION/
 
 #<a name="rais-examples" href="#rais-examples">#</a> Rais Examples
 
-###Industries In Location
+###Industries in Location
 |Year|Location|Industry|Occupation|
 |---|---|---|---|
-|<year_id>|<bra_id>|<font color="#D14">show</font>|<font color="#1e347b">all</font>|
+|<a href="#data-year">year</a>|<a href="#data-bra">bra_id</a>|<font color="#D14">show</font>|<font color="#1e347b">all</font>|
 
 **Example**: Industries in Minas Gerais (2012)
 
@@ -29,18 +29,129 @@ http://dataviva.info/secex/YEAR/LOCATION/PRODUCT/DESTINATION/
 |---|---|---|---|
 |2012|mg|<font color="#D14">show</font>|<font color="#1e347b">all</font>|
 
-`http://dataviva.info/rais/2012/mg/show.5/all/`
+```html
+http://dataviva.info/rais/2012/mg/show.5/all/
+```
 
 
-###Industries In Location That Employ Occupation
+###Industries in Location that Employ Occupation
 |Year|Location|Industry|Occupation|
 |---|---|---|---|
-|<year_id>|<bra_id>|<font color="#D14">show</font>|<cbo_id>|
+|<a href="#data-year">year</a>|<a href="#data-bra">bra_id</a>|<font color="#D14">show</font>|<a href="#data-cbo">cbo_id</a>|
 
 **Example**: Industries in Minas Gerais that employ Biologists (2012)
 
 |Year|Location|Industry|Occupation|
 |---|---|---|---|
-|2012|mg|<font color="#D14">show</font>|<font color="#1e347b">all</font>|
+|2012|mg|<font color="#D14">show</font>|2211|
 
-`http://dataviva.info/rais/2012/mg/show.5/2211/`
+```html
+http://dataviva.info/rais/2012/mg/show.5/2211/
+```
+
+
+###Occupations in Location
+|Year|Location|Industry|Occupation|
+|---|---|---|---|
+|<a href="#data-year">year</a>|<a href="#data-bra">bra_id</a>|<font color="#1e347b">all</font>|<font color="#D14">show</font>|
+
+**Example**: Occupations in Minas Gerais (2012)
+
+|Year|Location|Industry|Occupation|
+|---|---|---|---|
+|2012|mg|<font color="#1e347b">all</font>|<font color="#D14">show</font>|
+
+```html
+http://dataviva.info/rais/2012/mg/all/show.4/
+```
+
+
+###Occupations in Location Employed in an Industry
+|Year|Location|Industry|Occupation|
+|---|---|---|---|
+|<a href="#data-year">year</a>|<a href="#data-bra">bra_id</a>|<a href="#data-isic">isic_id</a>|<font color="#D14">show</font>|
+
+**Example**: Occupations in Minas Gerais employed in the Arts and Entertainment Industry (2012)
+
+|Year|Location|Industry|Occupation|
+|---|---|---|---|
+|2012|mg|r9000|<font color="#D14">show</font>|
+
+```html
+http://dataviva.info/rais/2012/mg/r9000/show.4/
+```
+
+###Industrial Activity in a Location
+|Year|Location|Industry|Occupation|
+|---|---|---|---|
+|<a href="#data-year">year</a>|<font color="#D14">show</font>|<font color="#1e347b">all</font>|<font color="#1e347b">all</font>|
+
+**Example**: Industrial Activity in Minas Gerais by Municipality (2012)
+
+|Year|Location|Industry|Occupation|
+|---|---|---|---|
+|2012|<font color="#D14">mg.show.8</font>|<font color="#1e347b">all</font>|<font color="#1e347b">all</font>|
+
+```html
+http://dataviva.info/rais/2012/mg.show.8/all/all/
+```
+
+###Industrial Activity in a Location
+|Year|Location|Industry|Occupation|
+|---|---|---|---|
+|<a href="#data-year">year</a>|<font color="#D14">show</font>|<font color="#1e347b">all</font>|<font color="#1e347b">all</font>|
+
+**Example**: Industrial Activity in Minas Gerais by Municipality (2012)
+
+|Year|Location|Industry|Occupation|
+|---|---|---|---|
+|2012|<font color="#D14">mg.show.8</font>|<font color="#1e347b">all</font>|<font color="#1e347b">all</font>|
+
+```html
+http://dataviva.info/rais/2012/mg.show.8/all/all/
+```
+
+###Locations with a Specified Industrial Activity
+|Year|Location|Industry|Occupation|
+|---|---|---|---|
+|<a href="#data-year">year</a>|<font color="#D14">show</font>|<a href="#data-isic">isic_id</a>|<font color="#1e347b">all</font>|
+
+**Example**: Municipalities in Minas Gerais that have the Arts and Entertainment Industry (2012)
+
+|Year|Location|Industry|Occupation|
+|---|---|---|---|
+|2012|<font color="#D14">mg.show.8</font>|r9000|<font color="#1e347b">all</font>|
+
+```html
+http://dataviva.info/rais/2012/mg.show.8/r9000/all/
+```
+
+###Locations that Employ a Specified Occupation
+|Year|Location|Industry|Occupation|
+|---|---|---|---|
+|<a href="#data-year">year</a>|<font color="#D14">show</font>|<font color="#1e347b">all</font>|<a href="#data-cbo">cbo_id</a>|
+
+**Example**: Municipalities in Minas Gerais that employ Biologists (2012)
+
+|Year|Location|Industry|Occupation|
+|---|---|---|---|
+|2012|<font color="#D14">mg.show.8</font>|<font color="#1e347b">all</font>|2211|
+
+```html
+http://dataviva.info/rais/2012/mg.show.8/all/2211/
+```
+
+###Locations that Employ a Specified Occupation in a Specified Industry
+|Year|Location|Industry|Occupation|
+|---|---|---|---|
+|<a href="#data-year">year</a>|<font color="#D14">show</font>|<a href="#data-isic">isic_id</a>|<a href="#data-cbo">cbo_id</a>|
+
+**Example**: Municipalities in Minas Gerais that employ Biologists in the Arts and Entertainment Industry (2012)
+
+|Year|Location|Industry|Occupation|
+|---|---|---|---|
+|2012|<font color="#D14">mg.show.8</font>|r9000|2211|
+
+```html
+http://dataviva.info/rais/2012/mg.show.8/r9000/2211/
+```
