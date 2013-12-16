@@ -1,7 +1,7 @@
 #[API](wiki/Api)
-* [Call Structure](wiki/Api#call-structure)
-* [Rais Examples](wiki/Api#rais-examples)
-* [Secex Examples](wiki/Api#secex-examples)
+* [Call Structure](wiki/Api#wiki-call-structure)
+* [Rais Examples](wiki/Api#wiki-rais-examples)
+* [Secex Examples](wiki/Api#wiki-secex-examples)
 
 #[Database Structure](wiki/Database)
 * [Naming Convention](wiki/Database#wiki-names)
