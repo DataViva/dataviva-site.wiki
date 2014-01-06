@@ -1,6 +1,6 @@
 The DataViva API is very closely related to the <a href="Database">database structure</a>. The URL path strucuture mirrors both the <a href="Database#wiki-rais">rais YBIO</a> and <a href="Database#wiki-secex">secex YBPW</a> tables.
 
-#<a name="call-structure" href="#call-structure">#</a> Call Structure
+#<a name="call-structure-data" href="#call-structure-data">#</a> Call Structure (Data Queries)
 The basic strucutre for making either a rais (employment) or secex (exports) API call is very similar. For rais the strucutre is as follows:
 
 ```html
@@ -21,6 +21,7 @@ http://dataviva.info/secex/YEAR/LOCATION/PRODUCT/DESTINATION/
 | `show.depth` |Limit results to specified attribute depth.|`show.5`|Only return data for attributes whose length is 5 characters.|
 | `attr.show.depth` |Limit results to specified attribute depth within the specified attribute.|`mg.show.8`|Only return data for attributes whose length is 8 characters (i.e. municipalities) within the state of Minas Gerais.|
 | `bra_id.distance` |Show results for all locations within the specified kilometer distance from given location.|`mg030000.90`|Show results for all municipalities within 90 kilometers of Belo Horizonte.|
+
 
 #<a name="rais-examples" href="#rais-examples">#</a> Rais Examples
 
@@ -284,4 +285,174 @@ http://dataviva.info/rais/2012/show.mg.8/all/aschn/
 
 ```html
 http://dataviva.info/rais/2012/show.mg.8/178703/aschn/
+```
+
+#<a name="call-structure-attr" href="#call-structure-attr">#</a> Call Structure (Attr Queries)
+To reduce redundancy in the data queries (shown above), only the IDs of the entities are returned. Thus, the user may be interested in building a lookup dictionary of meta data for any attributes returned by their data query. The Attr API includes the ability to look up individual records (e.g. What is the name for the HS product with the ID 010101?), a filtered set of records (e.g. what are all of the 2 digit HS products?) or all of them. The sample data call structure is shown below:
+
+```html
+http://dataviva.info/attrs/ATTR_TYPE/ID:OPTIONAL/
+```
+
+
+#<a name="attr-examples" href="#attr-examples">#</a> Attrs Examples
+
+###Brazilian Locations (states, meso regions, planning regions and municipalities)
+
+**ATTR_TYPE:**
+
+bra
+
+**Depths:**
+
+|2 Digit|4 Digit|7 Digit (only for Minas Gerais)|8 Digit|
+|---|---|---|---|
+|States|Meso Regions|Planning Regions|Municipalities|
+
+**Example**: Municipalities in Minas Gerais
+
+|Attr Type|ID|
+|---|---|
+|bra|mg.show.8|
+
+```html
+http://dataviva.info/attrs/bra/mg.show.8/
+```
+
+**Example**: All of the States in Brazil
+
+|Attr Type|ID|
+|---|---|
+|bra|show.2|
+
+```html
+http://dataviva.info/attrs/bra/show.2/
+```
+
+###Industries (ISIC)
+
+**ATTR_TYPE:**
+
+isic
+
+**Depths:**
+
+|1 Digit|3 Digit|5 Digit|
+|---|---|---|
+|Sector|Division|Class|
+
+**Example**: Classes in the Wholesale and Retail Sector
+
+|Attr Type|ID|
+|---|---|
+|isic|g.show.5|
+
+```html
+http://dataviva.info/attrs/isic/g.show.5/
+```
+
+**Example**: All Divisions
+
+|Attr Type|ID|
+|---|---|
+|isic|show.3|
+
+```html
+http://dataviva.info/attrs/isic/show.3/
+```
+
+###Occupations (CBO)
+
+**ATTR_TYPE:**
+
+cbo
+
+**Depths:**
+
+|1 Digit|2 Digit|4 Digit|
+|---|---|---|
+|Main Group|Principal Subgroup|Family|
+
+**Example**: Families in the Skilled Workers Main Group
+
+|Attr Type|ID|
+|---|---|
+|cbo|3.show.4|
+
+```html
+http://dataviva.info/attrs/cbo/3.show.4/
+```
+
+**Example**: All Occupations at All Levels of Nesting
+
+|Attr Type|ID|
+|---|---|
+|cbo||
+
+```html
+http://dataviva.info/attrs/cbo/
+```
+
+###Products (HS)
+
+**ATTR_TYPE:**
+
+hs
+
+**Depths:**
+
+|2 Digit|4 Digit|6 Digit|
+|---|---|---|
+|Section|Chapter|Position|
+
+**Example**: HS Positions in the Mineral Products Section
+
+|Attr Type|ID|
+|---|---|
+|hs|05.show.6|
+
+```html
+http://dataviva.info/attrs/hs/05.show.6/
+```
+
+**Example**: All Sections
+
+|Attr Type|ID|
+|---|---|
+|hs|show.2|
+
+```html
+http://dataviva.info/attrs/hs/show.2/
+```
+
+###Countries (WLD)
+
+**ATTR_TYPE:**
+
+wld
+
+**Depths:**
+
+|2 Digit|5 Digit|
+|---|---|
+|Continent|Country|
+
+**Example**: Countries in South America
+
+|Attr Type|ID|
+|---|---|
+|wld|sa.show.5|
+
+```html
+http://dataviva.info/attrs/wld/sa.show.5/
+```
+
+**Example**: All Countries
+
+|Attr Type|ID|
+|---|---|
+|wld|show.5|
+
+```html
+http://dataviva.info/attrs/wld/show.5/
 ```
