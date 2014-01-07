@@ -20,7 +20,7 @@ http://dataviva.info/secex/YEAR/LOCATION/PRODUCT/DESTINATION/
 | `+` |Joining multiple attributes.|`mg+sp`|Get data values for both Minas Gerais AND Sāo Paulo.|
 | `show.depth` |Limit results to specified attribute depth.|`show.5`|Only return data for attributes whose length is 5 characters.|
 | `attr.show.depth` |Limit results to specified attribute depth within the specified attribute.|`mg.show.8`|Only return data for attributes whose length is 8 characters (i.e. municipalities) within the state of Minas Gerais.|
-| `bra_id.distance` |Show results for all locations within the specified kilometer distance from given location.|`mg030000.90`|Show results for all municipalities within 90 kilometers of Belo Horizonte.|
+| `bra_id.distance` |Show results for all locations within the specified kilometer distance from given location. Any place that a municipality can be used, this can be substituted.|`mg030000.90`|Show results for all municipalities within 90 kilometers of Belo Horizonte.|
 
 
 #<a name="rais-examples" href="#rais-examples">#</a> Rais Examples
