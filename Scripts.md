@@ -211,7 +211,33 @@ Outputs: **yp_pcis.tsv**, **yw_ecis.tsv**
 
 Inputs: **yp_pcis.tsv**, **yb.tsv**, **ybp.tsv**
 
-Next, we calculate ECI values for each location.
+The ECI for a location is calculated as a sum of the shares of a location's exports' PCIs. We only include the products exported by a location with RCA >= 1. The following is a step-by-step example of how the ECI for a fictional location is calculated.
+
+```python
+exports = [1, 8, 2]
+exports_rca = [0.21, 33.1211, 1.09]
+```
+
+So now excluding the products which are not exported with RCA >= 1 we are left with the following export list:
+```python
+exports = [8, 2]
+```
+or represented as a share:
+```python
+exports = [0.8, 0.2]
+```
+
+Now using the PCI values for these products by multiplying them by the share of that product in that location's basket:
+```python
+pcis = [-0.034, 2.333]
+exports_as_pci_share = [-0.0272, 0.4666]
+```
+
+Summing these product's PCI shares we get the locations ECI
+```python
+eci = sum([-0.0272, 0.4666])
+eci == 0.4395
+```
 
 Output: **yb_ecis.tsv**
 
