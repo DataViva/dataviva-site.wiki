@@ -305,18 +305,18 @@ bra
 
 **Depths:**
 
-|2 Digit|4 Digit|7 Digit (only for Minas Gerais)|8 Digit|
-|---|---|---|---|
-|States|Meso Regions|Planning Regions|Municipalities|
+|1 Digit|3 Digit|5 Digit|7 Digit|9 Digit|
+|---|---|---|---|---|
+|Regions|States|Meso Regions|Micro Regions|Municipalities|
 
 **Example**: Municipalities in Minas Gerais
 
 |Attr Type|ID|
 |---|---|
-|bra|mg.show.8|
+|bra|4mg.show.9|
 
 ```html
-http://dataviva.info/attrs/bra/mg.show.8/
+http://dataviva.info/attrs/bra/4mg.show.9/
 ```
 
 **Example**: All of the States in Brazil
