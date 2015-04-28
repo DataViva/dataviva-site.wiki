@@ -3,6 +3,7 @@
 * [Rais Examples](wiki/Api#wiki-rais-examples)
 * [Secex Examples](wiki/Api#wiki-secex-examples)
 * [Higher Education Examples](wiki/Api#wiki-hedu-examples)
+* [School Census Examples](wiki/Api#wiki-sc-examples)
 * [Call Structure (Attr Queries)](wiki/Api#wiki-call-structure-attr)
 * [Attr Examples](wiki/Api#wiki-attr-examples)
 
