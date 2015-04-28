@@ -82,10 +82,10 @@ http://dataviva.info/rais/2012/4mg/all/show.4/
 
 |Year|Location|Industry|Occupation|
 |---|---|---|---|
-|2012|mg|r9000|<font color="#D14">show</font>|
+|2012|mg|r90019|<font color="#D14">show</font>|
 
 ```html
-http://dataviva.info/rais/2012/4mg/r9000/show.4/
+http://dataviva.info/rais/2012/4mg/r90019/show.4/
 ```
 
 ###Industrial Activity in a Location
@@ -127,10 +127,10 @@ http://dataviva.info/rais/2012/4mg.show.9/all/all/
 
 |Year|Location|Industry|Occupation|
 |---|---|---|---|
-|2012|<font color="#D14">4mg.show.9</font>|r9000|<font color="#1e347b">all</font>|
+|2012|<font color="#D14">4mg.show.9</font>|r90019|<font color="#1e347b">all</font>|
 
 ```html
-http://dataviva.info/rais/2012/4mg.show.9/r9000/all/
+http://dataviva.info/rais/2012/4mg.show.9/r90019/all/
 ```
 
 ###Locations that Employ a Specified Occupation
@@ -157,10 +157,10 @@ http://dataviva.info/rais/2012/4mg.show.9/all/2211/
 
 |Year|Location|Industry|Occupation|
 |---|---|---|---|
-|2012|<font color="#D14">4mg.show.9</font>|r9000|2211|
+|2012|<font color="#D14">4mg.show.9</font>|r90019|2211|
 
 ```html
-http://dataviva.info/rais/2012/4mg.show.9/r9000/2211/
+http://dataviva.info/rais/2012/4mg.show.9/r90019/2211/
 ```
 
 #<a name="secex-examples" href="#secex-examples">#</a> Secex Examples
