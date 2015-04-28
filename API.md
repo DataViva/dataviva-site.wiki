@@ -19,7 +19,7 @@ http://dataviva.info/secex/YEAR/LOCATION/PRODUCT/DESTINATION/
 |---|---|---|---|
 | `+` |Joining multiple attributes.|`mg+sp`|Get data values for both Minas Gerais AND Sāo Paulo.|
 | `show.depth` |Limit results to specified attribute depth.|`show.5`|Only return data for attributes whose length is 5 characters.|
-| `attr.show.depth` |Limit results to specified attribute depth within the specified attribute.|`mg.show.8`|Only return data for attributes whose length is 8 characters (i.e. municipalities) within the state of Minas Gerais.|
+| `attr.show.depth` |Limit results to specified attribute depth within the specified attribute.|`4mg.show.9`|Only return data for attributes whose length is 8 characters (i.e. municipalities) within the state of Minas Gerais.|
 | `bra_id.distance` |Show results for all locations within the specified kilometer distance from given location. Any place that a municipality can be used, this can be substituted.|`mg030000.90`|Show results for all municipalities within 90 kilometers of Belo Horizonte.|
 
 
@@ -97,10 +97,10 @@ http://dataviva.info/rais/2012/mg/r9000/show.4/
 
 |Year|Location|Industry|Occupation|
 |---|---|---|---|
-|2012|<font color="#D14">mg.show.8</font>|<font color="#1e347b">all</font>|<font color="#1e347b">all</font>|
+|2012|<font color="#D14">4mg.show.9</font>|<font color="#1e347b">all</font>|<font color="#1e347b">all</font>|
 
 ```html
-http://dataviva.info/rais/2012/mg.show.8/all/all/
+http://dataviva.info/rais/2012/4mg.show.9/all/all/
 ```
 
 ###Industrial Activity in a Location
@@ -112,10 +112,10 @@ http://dataviva.info/rais/2012/mg.show.8/all/all/
 
 |Year|Location|Industry|Occupation|
 |---|---|---|---|
-|2012|<font color="#D14">mg.show.8</font>|<font color="#1e347b">all</font>|<font color="#1e347b">all</font>|
+|2012|<font color="#D14">4mg.show.9</font>|<font color="#1e347b">all</font>|<font color="#1e347b">all</font>|
 
 ```html
-http://dataviva.info/rais/2012/mg.show.8/all/all/
+http://dataviva.info/rais/2012/4mg.show.9/all/all/
 ```
 
 ###Locations with a Specified Industrial Activity
@@ -127,10 +127,10 @@ http://dataviva.info/rais/2012/mg.show.8/all/all/
 
 |Year|Location|Industry|Occupation|
 |---|---|---|---|
-|2012|<font color="#D14">mg.show.8</font>|r9000|<font color="#1e347b">all</font>|
+|2012|<font color="#D14">4mg.show.9</font>|r9000|<font color="#1e347b">all</font>|
 
 ```html
-http://dataviva.info/rais/2012/mg.show.8/r9000/all/
+http://dataviva.info/rais/2012/4mg.show.9/r9000/all/
 ```
 
 ###Locations that Employ a Specified Occupation
@@ -142,10 +142,10 @@ http://dataviva.info/rais/2012/mg.show.8/r9000/all/
 
 |Year|Location|Industry|Occupation|
 |---|---|---|---|
-|2012|<font color="#D14">mg.show.8</font>|<font color="#1e347b">all</font>|2211|
+|2012|<font color="#D14">4mg.show.9</font>|<font color="#1e347b">all</font>|2211|
 
 ```html
-http://dataviva.info/rais/2012/mg.show.8/all/2211/
+http://dataviva.info/rais/2012/4mg.show.9/all/2211/
 ```
 
 ###Locations that Employ a Specified Occupation in a Specified Industry
@@ -157,10 +157,10 @@ http://dataviva.info/rais/2012/mg.show.8/all/2211/
 
 |Year|Location|Industry|Occupation|
 |---|---|---|---|
-|2012|<font color="#D14">mg.show.8</font>|r9000|2211|
+|2012|<font color="#D14">4mg.show.9</font>|r9000|2211|
 
 ```html
-http://dataviva.info/rais/2012/mg.show.8/r9000/2211/
+http://dataviva.info/rais/2012/4mg.show.9/r9000/2211/
 ```
 
 #<a name="secex-examples" href="#secex-examples">#</a> Secex Examples
@@ -236,10 +236,10 @@ http://dataviva.info/rais/2012/mg/178703/show.5/
 
 |Year|Location|Product|Trade Partner|
 |---|---|---|---|
-|2012|mg.show.8|<font color="#1e347b">all</font>|<font color="#1e347b">all</font>|
+|2012|4mg.show.9|<font color="#1e347b">all</font>|<font color="#1e347b">all</font>|
 
 ```html
-http://dataviva.info/rais/2012/show.mg.8/all/all/
+http://dataviva.info/rais/2012/4mg.show.9/all/all/
 ```
 
 ###Exports of Product by Locations
@@ -251,10 +251,10 @@ http://dataviva.info/rais/2012/show.mg.8/all/all/
 
 |Year|Location|Product|Trade Partner|
 |---|---|---|---|
-|2012|mg.show.8|178703|<font color="#1e347b">all</font>|
+|2012|4mg.show.9|178703|<font color="#1e347b">all</font>|
 
 ```html
-http://dataviva.info/rais/2012/show.mg.8/178703/all/
+http://dataviva.info/rais/2012/4mg.show.9/178703/all/
 ```
 
 ###Locations that Export to Destination
@@ -266,10 +266,10 @@ http://dataviva.info/rais/2012/show.mg.8/178703/all/
 
 |Year|Location|Product|Trade Partner|
 |---|---|---|---|
-|2012|mg.show.8|<font color="#1e347b">all</font>|aschn|
+|2012|4mg.show.9|<font color="#1e347b">all</font>|aschn|
 
 ```html
-http://dataviva.info/rais/2012/show.mg.8/all/aschn/
+http://dataviva.info/rais/2012/4mg.show.9/all/aschn/
 ```
 
 ###Locations that Export Product to Destination
@@ -281,10 +281,10 @@ http://dataviva.info/rais/2012/show.mg.8/all/aschn/
 
 |Year|Location|Product|Trade Partner|
 |---|---|---|---|
-|2012|mg.show.8|178703|aschn|
+|2012|4mg.show.9|178703|aschn|
 
 ```html
-http://dataviva.info/rais/2012/show.mg.8/178703/aschn/
+http://dataviva.info/rais/2012/4mg.show.9/178703/aschn/
 ```
 
 #<a name="call-structure-attr" href="#call-structure-attr">#</a> Call Structure (Attr Queries)
