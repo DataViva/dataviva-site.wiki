@@ -11,6 +11,10 @@ To simplify naming the various disaggregate data tables (and also some attribute
 |Occupation|o|cbo_id|
 |Product|p|hs_id|
 |Trade Partner|w|wld_id|
+|School|s|school_id|
+|University|u|university_id|
+|Course (Higher Education)|c|course_hedu_id|
+|Course (School Census)|c|course_sc_id|
 
 #<a name="attrs" href="#wiki-attrs">#</a> Attribute Tables
 Each data point often has multiple indexes that may correspond to locations, occupations, and so on. The data tables for those data points store small **VARCHAR** values as indexes that are Foreign Keys to an appropriate attribute table.
