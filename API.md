@@ -399,9 +399,9 @@ hs
 
 **Depths:**
 
-|2 Digit|4 Digit|6 Digit|
+|2 Digit|6 Digit|
 |---|---|---|
-|Section|Chapter|Position|
+|Section|Position|
 
 **Example**: HS Positions in the Mineral Products Section
 
