@@ -26,7 +26,7 @@ http://dataviva.info/secex/YEAR/LOCATION/PRODUCT/DESTINATION/
 ###Industries in Location
 |Year|Location|Industry|Occupation|
 |---|---|---|---|
-|<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/2/">bra_id</a>|<font color="#D14">show</font>|<font color="#1e347b">all</font>|
+|<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/3/">bra_id</a>|<font color="#D14">show</font>|<font color="#1e347b">all</font>|
 
 **Example**: Industries in Minas Gerais (2012)
 
@@ -42,7 +42,7 @@ http://dataviva.info/rais/2012/4mg/show.5/all/
 ###Industries in Location that Employ Occupation
 |Year|Location|Industry|Occupation|
 |---|---|---|---|
-|<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/2/">bra_id</a>|<font color="#D14">show</font>|<a href="http://dataviva.info/about/classification/cbo/1/">cbo_id</a>|
+|<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/3/">bra_id</a>|<font color="#D14">show</font>|<a href="http://dataviva.info/about/classification/cbo/1/">cbo_id</a>|
 
 **Example**: Industries in Minas Gerais that employ Biologists (2012)
 
@@ -58,7 +58,7 @@ http://dataviva.info/rais/2012/4mg/show.5/2211/
 ###Occupations in Location
 |Year|Location|Industry|Occupation|
 |---|---|---|---|
-|<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/2/">bra_id</a>|<font color="#1e347b">all</font>|<font color="#D14">show</font>|
+|<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/3/">bra_id</a>|<font color="#1e347b">all</font>|<font color="#D14">show</font>|
 
 **Example**: Occupations in Minas Gerais (2012)
 
@@ -74,7 +74,7 @@ http://dataviva.info/rais/2012/4mg/all/show.4/
 ###Occupations in Location Employed in an Industry
 |Year|Location|Industry|Occupation|
 |---|---|---|---|
-|<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/2/">bra_id</a>|<a href="http://dataviva.info/about/classification/cnae/1/">cnae_id</a>|<font color="#D14">show</font>|
+|<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/3/">bra_id</a>|<a href="http://dataviva.info/about/classification/cnae/1/">cnae_id</a>|<font color="#D14">show</font>|
 
 **Example**: Occupations in Minas Gerais employed in the Arts and Entertainment Industry (2012)
 
@@ -166,7 +166,7 @@ http://dataviva.info/rais/2012/4mg.show.9/r90019/2211/
 ###Exports of Location
 |Year|Location|Product|Trade Partner|
 |---|---|---|---|
-|<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/2/">bra_id</a>|<font color="#D14">show</font>|<font color="#1e347b">all</font>|
+|<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/3/">bra_id</a>|<font color="#D14">show</font>|<font color="#1e347b">all</font>|
 
 **Example**: Exports of Minas Gerais (2012)
 
@@ -182,7 +182,7 @@ http://dataviva.info/rais/2012/4mg/show.6/all/
 ###Exports of Location to Trade Partner
 |Year|Location|Product|Trade Partner|
 |---|---|---|---|
-|<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/2/">bra_id</a>|<font color="#D14">show</font>|<a href="http://dataviva.info/about/classification/wld/2/">wld_id</a>|
+|<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/3/">bra_id</a>|<font color="#D14">show</font>|<a href="http://dataviva.info/about/classification/wld/2/">wld_id</a>|
 
 **Example**: Exports of Minas Gerais to China (2012)
 
@@ -198,7 +198,7 @@ http://dataviva.info/rais/2012/4mg/show.6/aschn/
 ###Export Destinations of Location
 |Year|Location|Product|Trade Partner|
 |---|---|---|---|
-|<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/2/">bra_id</a>|<font color="#1e347b">all</font>|<font color="#D14">show</font>|
+|<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/3/">bra_id</a>|<font color="#1e347b">all</font>|<font color="#D14">show</font>|
 
 **Example**: Export Destinations of Minas Gerais (2012)
 
@@ -213,7 +213,7 @@ http://dataviva.info/rais/2012/4mg/all/show.5/
 ###Export Destinations of Product from a Location
 |Year|Location|Product|Trade Partner|
 |---|---|---|---|
-|<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/2/">bra_id</a>|<a href="http://dataviva.info/about/classification/hs/2/">hs_id</a>|<font color="#D14">show</font>|
+|<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/3/">bra_id</a>|<a href="http://dataviva.info/about/classification/hs/2/">hs_id</a>|<font color="#D14">show</font>|
 
 **Example**: Export Destinations of Cars from Minas Gerais (2012)
 
@@ -290,7 +290,7 @@ http://dataviva.info/rais/2012/4mg.show.9/178703/aschn/
 ###Industries in Location
 |Year|Location|University|Course|
 |---|---|---|---|
-|<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/2/">bra_id</a>|<font color="#D14">show</font>|<font color="#1e347b">all</font>|
+|<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/3/">bra_id</a>|<font color="#D14">show</font>|<font color="#1e347b">all</font>|
 
 **Example**: Universities in Minas Gerais (2012)
 
@@ -307,7 +307,7 @@ http://dataviva.info/hedu/2012/4mg/show/all/
 ###Industries in Location
 |Year|Location|School|Course|
 |---|---|---|---|
-|<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/2/">bra_id</a>|<font color="#D14">show</font>|<font color="#1e347b">all</font>|
+|<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/3/">bra_id</a>|<font color="#D14">show</font>|<font color="#1e347b">all</font>|
 
 **Example**: Schools in Minas Gerais (2012)
 
