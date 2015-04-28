@@ -37,7 +37,7 @@ http://dataviva.info/secex/YEAR/LOCATION/PRODUCT/DESTINATION/
 |2012|mg|<font color="#D14">show</font>|<font color="#1e347b">all</font>|
 
 ```html
-http://dataviva.info/rais/2012/mg/show.5/all/
+http://dataviva.info/rais/2012/4mg/show.5/all/
 ```
 
 
@@ -53,7 +53,7 @@ http://dataviva.info/rais/2012/mg/show.5/all/
 |2012|mg|<font color="#D14">show</font>|2211|
 
 ```html
-http://dataviva.info/rais/2012/mg/show.5/2211/
+http://dataviva.info/rais/2012/4mg/show.5/2211/
 ```
 
 
@@ -69,7 +69,7 @@ http://dataviva.info/rais/2012/mg/show.5/2211/
 |2012|mg|<font color="#1e347b">all</font>|<font color="#D14">show</font>|
 
 ```html
-http://dataviva.info/rais/2012/mg/all/show.4/
+http://dataviva.info/rais/2012/4mg/all/show.4/
 ```
 
 
@@ -85,7 +85,7 @@ http://dataviva.info/rais/2012/mg/all/show.4/
 |2012|mg|r9000|<font color="#D14">show</font>|
 
 ```html
-http://dataviva.info/rais/2012/mg/r9000/show.4/
+http://dataviva.info/rais/2012/4mg/r9000/show.4/
 ```
 
 ###Industrial Activity in a Location
@@ -177,7 +177,7 @@ http://dataviva.info/rais/2012/4mg.show.9/r9000/2211/
 |2012|mg|<font color="#D14">show</font>|<font color="#1e347b">all</font>|
 
 ```html
-http://dataviva.info/rais/2012/mg/show.6/all/
+http://dataviva.info/rais/2012/4mg/show.6/all/
 ```
 
 
@@ -193,7 +193,7 @@ http://dataviva.info/rais/2012/mg/show.6/all/
 |2012|mg|<font color="#D14">show</font>|aschn|
 
 ```html
-http://dataviva.info/rais/2012/mg/show.6/aschn/
+http://dataviva.info/rais/2012/4mg/show.6/aschn/
 ```
 
 
@@ -209,7 +209,7 @@ http://dataviva.info/rais/2012/mg/show.6/aschn/
 |2012|mg|<font color="#1e347b">all</font>|<font color="#D14">show</font>|
 
 ```html
-http://dataviva.info/rais/2012/mg/all/show.5/
+http://dataviva.info/rais/2012/4mg/all/show.5/
 ```
 
 ###Export Destinations of Product from a Location
@@ -224,7 +224,7 @@ http://dataviva.info/rais/2012/mg/all/show.5/
 |2012|mg|178703|<font color="#D14">show</font>|
 
 ```html
-http://dataviva.info/rais/2012/mg/178703/show.5/
+http://dataviva.info/rais/2012/4mg/178703/show.5/
 ```
 
 ###Exports of Location Showing Locations
