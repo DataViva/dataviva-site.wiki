@@ -301,6 +301,24 @@ http://dataviva.info/rais/2012/4mg.show.9/178703/aschn/
 ```html
 http://dataviva.info/hedu/2012/4mg/show/all/
 ```
+
+#<a name="sc-examples" href="#sc-examples">#</a>School Census Examples
+
+###Industries in Location
+|Year|Location|School|Course|
+|---|---|---|---|
+|<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/2/">bra_id</a>|<font color="#D14">show</font>|<font color="#1e347b">all</font>|
+
+**Example**: Schools in Minas Gerais (2012)
+
+|Year|Location|University|Course|
+|---|---|---|---|
+|2012|4mg|<font color="#D14">show</font>|<font color="#1e347b">all</font>|
+
+```html
+http://dataviva.info/hedu/2012/4mg/show/all/
+```
+
 #<a name="call-structure-attr" href="#call-structure-attr">#</a> Call Structure (Attr Queries)
 To reduce redundancy in the data queries (shown above), only the IDs of the entities are returned. Thus, the user may be interested in building a lookup dictionary of meta data for any attributes returned by their data query. The Attr API includes the ability to look up individual records (e.g. What is the name for the HS product with the ID 010101?), a filtered set of records (e.g. what are all of the 2 digit HS products?) or all of them. The sample data call structure is shown below:
 
