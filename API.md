@@ -76,7 +76,7 @@ http://dataviva.info/rais/2012/4mg/all/show.4/
 ###Occupations in Location Employed in an Industry
 |Year|Location|Industry|Occupation|
 |---|---|---|---|
-|<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/2/">bra_id</a>|<a href="http://dataviva.info/about/classification/isic/1/">isic_id</a>|<font color="#D14">show</font>|
+|<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/2/">bra_id</a>|<a href="http://dataviva.info/about/classification/cnae/1/">cnae_id</a>|<font color="#D14">show</font>|
 
 **Example**: Occupations in Minas Gerais employed in the Arts and Entertainment Industry (2012)
 
@@ -121,7 +121,7 @@ http://dataviva.info/rais/2012/4mg.show.9/all/all/
 ###Locations with a Specified Industrial Activity
 |Year|Location|Industry|Occupation|
 |---|---|---|---|
-|<a href="#data-year">year</a>|<font color="#D14">show</font>|<a href="http://dataviva.info/about/classification/isic/1/">isic_id</a>|<font color="#1e347b">all</font>|
+|<a href="#data-year">year</a>|<font color="#D14">show</font>|<a href="http://dataviva.info/about/classification/cnae/1/">cnae_id</a>|<font color="#1e347b">all</font>|
 
 **Example**: Municipalities in Minas Gerais that have the Arts and Entertainment Industry (2012)
 
@@ -151,7 +151,7 @@ http://dataviva.info/rais/2012/4mg.show.9/all/2211/
 ###Locations that Employ a Specified Occupation in a Specified Industry
 |Year|Location|Industry|Occupation|
 |---|---|---|---|
-|<a href="#data-year">year</a>|<font color="#D14">show</font>|<a href="http://dataviva.info/about/classification/isic/1/">isic_id</a>|<a href="http://dataviva.info/about/classification/cbo/1/">cbo_id</a>|
+|<a href="#data-year">year</a>|<font color="#D14">show</font>|<a href="http://dataviva.info/about/classification/cnae/1/">cnae_id</a>|<a href="http://dataviva.info/about/classification/cbo/1/">cbo_id</a>|
 
 **Example**: Municipalities in Minas Gerais that employ Biologists in the Arts and Entertainment Industry (2012)
 
@@ -329,11 +329,11 @@ http://dataviva.info/attrs/bra/4mg.show.9/
 http://dataviva.info/attrs/bra/show.2/
 ```
 
-###Industries (ISIC)
+###Industries (CNAE)
 
 **ATTR_TYPE:**
 
-isic
+cnae
 
 **Depths:**
 
@@ -345,20 +345,20 @@ isic
 
 |Attr Type|ID|
 |---|---|
-|isic|g.show.5|
+|cnae|a.show.6|
 
 ```html
-http://dataviva.info/attrs/isic/g.show.5/
+http://dataviva.info/attrs/cnae/a.show.6/
 ```
 
 **Example**: All Divisions
 
 |Attr Type|ID|
 |---|---|
-|isic|show.3|
+|cnae|show.3|
 
 ```html
-http://dataviva.info/attrs/isic/show.3/
+http://dataviva.info/attrs/cnae/show.3/
 ```
 
 ###Occupations (CBO)
@@ -369,9 +369,9 @@ cbo
 
 **Depths:**
 
-|1 Digit|2 Digit|4 Digit|
-|---|---|---|
-|Main Group|Principal Subgroup|Family|
+|1 Digit|4 Digit|
+|---|---|
+|Main Group|Family|
 
 **Example**: Families in the Skilled Workers Main Group
 
