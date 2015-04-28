@@ -302,7 +302,7 @@ http://dataviva.info/rais/2012/4mg.show.9/178703/aschn/
 http://dataviva.info/hedu/2012/4mg/show/all/
 ```
 
-#<a name="sc-examples" href="#sc-examples">#</a>School Census Examples
+#<a name="sc-examples" href="#sc-examples">#</a> School Census Examples
 
 ###Industries in Location
 |Year|Location|School|Course|
@@ -311,7 +311,7 @@ http://dataviva.info/hedu/2012/4mg/show/all/
 
 **Example**: Schools in Minas Gerais (2012)
 
-|Year|Location|University|Course|
+|Year|Location|School|Course|
 |---|---|---|---|
 |2012|4mg|<font color="#D14">show</font>|<font color="#1e347b">all</font>|
 
