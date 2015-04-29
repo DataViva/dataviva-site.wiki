@@ -222,10 +222,10 @@ The following variables are available in every SECEX table.
 ###Calculations
 |table|rca|rca_wld|distance|distance_wld|opp_gain|opp_gain_wld|eci|pci|hs_diversity|hs_diversity_eff|wld_diversity|wld_diversity_eff|bra_diversity|bra_diversity_eff|
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|rais_ybpw|||||||||||||||
-|rais_ybp|**X**|**X**|**X**|**X**|**X**|**X**|||||||||
-|rais_ybw|||||||||||||||
-|rais_ypw|||||||||||||||
-|rais_yb|||||||**X**||**X**|**X**|**X**|**X**|||
-|rais_yp||**X**||||||**X**|||**X**|**X**|**X**|**X**|
-|rais_yw|||||||**X**||**X**|**X**|||**X**|**X**|
+|secex_ybpw|||||||||||||||
+|secex_ymbp|**X**|**X**|**X**|**X**|**X**|**X**|||||||||
+|secex_ymbw|||||||||||||||
+|secex_ympw|||||||||||||||
+|secex_ymb|||||||**X**||**X**|**X**|**X**|**X**|||
+|secex_ymp||**X**||||||**X**|||**X**|**X**|**X**|**X**|
+|secex_ymw|||||||**X**||**X**|**X**|||**X**|**X**|
