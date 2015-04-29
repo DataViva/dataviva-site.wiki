@@ -252,6 +252,11 @@ The following variables are available in every HEDU table.
 |---|:-:|:-:|:-:|:-:|:-:|
 |hedu_ybuc|**X**|**X**|**X**|**X**|
 |hedu_ybc|**X**|**X**||**X**|
+|hedu_ybu|**X**|**X**|**X**||
+|hedu_yuc|**X**||**X**|**X**|
+|hedu_yb|**X**|**X**|||
+|hedu_yc|**X**|||**X**|
+|hedu_yu|**X**||**X**||
 
 ###Calculations
 |table|rca|rca_wld|distance|distance_wld|opp_gain|opp_gain_wld|eci|pci|hs_diversity|hs_diversity_eff|wld_diversity|wld_diversity_eff|bra_diversity|bra_diversity_eff|
