@@ -258,13 +258,24 @@ The following variables are available in every HEDU table.
 |hedu_yc|**X**|||**X**|
 |hedu_yu|**X**||**X**||
 
-###Calculations
-|table|rca|rca_wld|distance|distance_wld|opp_gain|opp_gain_wld|eci|pci|hs_diversity|hs_diversity_eff|wld_diversity|wld_diversity_eff|bra_diversity|bra_diversity_eff|
-|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|secex_ybpw|||||||||||||||
-|secex_ymbp|**X**|**X**|**X**|**X**|**X**|**X**|||||||||
-|secex_ymbw|||||||||||||||
-|secex_ympw|||||||||||||||
-|secex_ymb|||||||**X**||**X**|**X**|**X**|**X**|||
-|secex_ymp||**X**||||||**X**|||**X**|**X**|**X**|**X**|
-|secex_ymw|||||||**X**||**X**|**X**|||**X**|**X**|
+##<a name="sc" href="#wiki-sc">#</a> School Census (SC)
+
+###Base Values
+The following variables are available in every SC table.
+
+|Key|Description|
+|---|---|
+|classes|Number of classes|
+|age|Average age of students|
+|enrolled|Number of enrolled students|
+
+###Disaggregate Keys
+|table|year|bra_id|school_id|course_sc_id|
+|---|:-:|:-:|:-:|:-:|:-:|
+|sc_ybsc|**X**|**X**|**X**|**X**|
+|sc_ybc|**X**|**X**||**X**|
+|sc_ybs|**X**|**X**|**X**||
+|sc_ysc|**X**||**X**|**X**|
+|sc_yb|**X**|**X**|||
+|sc_yc|**X**|||**X**|
+|sc_ys|**X**||**X**||
