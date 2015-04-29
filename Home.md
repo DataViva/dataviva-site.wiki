@@ -22,7 +22,7 @@
 	* [School Census](wiki/Database#wiki-sc)
 
 #[Data Scripts](wiki/Scripts)
-* [Documented on the dataviva-script wiki](https://github.com/DataViva/dataviva-scripts/wiki)
+* [Documented on the dataviva-scripts wiki](https://github.com/DataViva/dataviva-scripts/wiki)
 
 
 #[Server Setup](wiki/Server)
