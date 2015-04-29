@@ -202,11 +202,12 @@ The following variables are available in every SECEX table.
 
 |Key|Description|
 |---|---|
-|val_usd|Total Export Value, in US Dollars|
-|val_usd_growth_val|1-Year Export Growth Value|
-|val_usd_growth_val_5|5-Year Export Growth Value|
-|val_usd_growth_pct|1-Year Export Growth Percentage|
-|val_usd_growth_pct_5|5-Year Export Growth Percentage|
+|export_val|Total Export Value, in US Dollars|
+|import_val|Total Import Value, in US Dollars|
+|export_val_growth|1-Year Export Growth Percentage|
+|export_val_growth_5|5-Year Export Growth Percentage|
+|import_val_growth|1-Year Import Growth Percentage|
+|import_val_growth_5|5-Year Import Growth Percentage|
 
 ###Disaggregate Keys
 |table|year|month|bra_id|hs_id|wld_id|
