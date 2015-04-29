@@ -209,15 +209,15 @@ The following variables are available in every SECEX table.
 |val_usd_growth_pct_5|5-Year Export Growth Percentage|
 
 ###Disaggregate Keys
-|table|year|bra_id|hs_id|wld_id|
-|---|:-:|:-:|:-:|:-:|
-|rais_ybpw|**X**|**X**|**X**|**X**|
-|rais_ybp|**X**|**X**|**X**||
-|rais_ybw|**X**|**X**||**X**|
-|rais_ypw|**X**||**X**|**X**|
-|rais_yb|**X**|**X**|||
-|rais_yp|**X**||**X**||
-|rais_yw|**X**|||**X**|
+|table|year|month|bra_id|hs_id|wld_id|
+|---|:-:|:-:|:-:|:-:|:-:|
+|secex_ymbpw|**X**|**X**|**X**|**X**|**X**|
+|secex_ymbp|**X**|**X**|**X**|**X**||
+|secex_ymbw|**X**|**X**|**X**||**X**|
+|secex_ympw|**X**|**X**||**X**|**X**|
+|secex_ymb|**X**|**X**|**X**|||
+|secex_ymp|**X**|**X**||**X**||
+|secex_ymw|**X**|**X**|||**X**|
 
 ###Calculations
 |table|rca|rca_wld|distance|distance_wld|opp_gain|opp_gain_wld|eci|pci|hs_diversity|hs_diversity_eff|wld_diversity|wld_diversity_eff|bra_diversity|bra_diversity_eff|
