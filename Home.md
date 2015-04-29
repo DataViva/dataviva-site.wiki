@@ -17,7 +17,9 @@
 	* [Trade Partners](wiki/Database#wiki-attrswld)
 * [Data Tables](wiki/Database#wiki-data)
 	* [RAIS](wiki/Database#wiki-rais)
-	* [SECEX](wiki/Database#wiki-rais)
+	* [SECEX](wiki/Database#wiki-secex)
+	* [Higher Education](wiki/Database#wiki-hedu)
+	* [School Census](wiki/Database#wiki-sc)
 
 #[Data Scripts](wiki/Scripts)
 * [Raw Data](wiki/Scripts#wiki-raw)
