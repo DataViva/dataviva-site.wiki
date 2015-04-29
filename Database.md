@@ -230,3 +230,36 @@ The following variables are available in every SECEX table.
 |secex_ymb|||||||**X**||**X**|**X**|**X**|**X**|||
 |secex_ymp||**X**||||||**X**|||**X**|**X**|**X**|**X**|
 |secex_ymw|||||||**X**||**X**|**X**|||**X**|**X**|
+
+##<a name="hedu" href="#wiki-hedu">#</a> Higher Education (HEDU)
+
+###Base Values
+The following variables are available in every HEDU table.
+
+|Key|Description|
+|---|---|
+|enrolled|Number of enrolled students|
+|age|Average age of students|
+|graduates|Number of graduating students|
+|entrants|Number of entering students|
+|morning|Number of morning students|
+|afternoon|Number of afternoon students|
+|night|Number of night students|
+|full_time|Number of full-time students|
+
+###Disaggregate Keys
+|table|year|bra_id|university_id|course_hedu_id|
+|---|:-:|:-:|:-:|:-:|:-:|
+|hedu_ybuc|**X**|**X**|**X**|**X**|
+|hedu_ybc|**X**|**X**||**X**|
+
+###Calculations
+|table|rca|rca_wld|distance|distance_wld|opp_gain|opp_gain_wld|eci|pci|hs_diversity|hs_diversity_eff|wld_diversity|wld_diversity_eff|bra_diversity|bra_diversity_eff|
+|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|secex_ybpw|||||||||||||||
+|secex_ymbp|**X**|**X**|**X**|**X**|**X**|**X**|||||||||
+|secex_ymbw|||||||||||||||
+|secex_ympw|||||||||||||||
+|secex_ymb|||||||**X**||**X**|**X**|**X**|**X**|||
+|secex_ymp||**X**||||||**X**|||**X**|**X**|**X**|**X**|
+|secex_ymw|||||||**X**||**X**|**X**|||**X**|**X**|
