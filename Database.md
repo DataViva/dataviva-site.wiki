@@ -39,20 +39,10 @@ There are 4 tables that store data regarding Brazilian Locations.
 |article_pt|Whether the Portuguese name requires an article when conjugated in a sentence.|
 |color|The DataViva generated color to represent this location (unique by states).|
 
-###Planning Regions
-> **MySQL Table:** attrs_bra_pr
-
-A lookup table to determine which municipalities are in which planning region (Minas Gerais only). Used in the first step of cleaning the raw data, to aggregate municipality data to the appropriate planning regions.
-
-|Key|Description|
-|---|---|
-|pr_id|Planning Region ID that corresponds to the IDs in the General Attribute table.|
-|bra_id|Municipality ID that corresponds to the IDs in the General Attribute table.|
-
 ###Municipality Distance
 > **MySQL Table:** attrs_bb
 
-A lookup table to determine which municipalities are in which planning region (Minas Gerais only).
+A table of distances (in kilometers) between each municipality.
 
 |Key|Description|
 |---|---|
