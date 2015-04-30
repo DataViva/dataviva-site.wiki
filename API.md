@@ -345,7 +345,7 @@ http://en.dataviva.info/hedu/2012/4mg/00575/show/
 |---|---|---|---|
 |<a href="#data-year">year</a>|<a href="http://en.dataviva.info/about/classification/bra/3/">bra_id</a>|<font color="#D14">show</font>|<a href="http://en.dataviva.info/about/classification/course_hedu/6/">course_hedu_id</a>|
 
-**Example**: Universities in Minas Gerais that teach Computer Science
+**Example**: Universities in Minas Gerais that teach Computer Science (2012)
 
 |Year|Location|University|Course|
 |---|---|---|---|
@@ -369,7 +369,7 @@ http://en.dataviva.info/hedu/2012/4mg/show/481C01/
 |2012|4mg|<font color="#D14">all</font>|<font color="#1e347b">show</font>|
 
 ```html
-http://en.dataviva.info/sc/2012/4mg/al/show/
+http://en.dataviva.info/sc/2012/4mg/all/show/
 ```
 
 #<a name="call-structure-attr" href="#call-structure-attr">#</a> Call Structure (Attr Queries)
