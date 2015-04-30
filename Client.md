@@ -37,10 +37,10 @@ Leon is a library that converts standard HTML input elements (such as radio butt
 
 Full documentation can be found [here](https://github.com/davelandry/leon/wiki).
 
-##<a name="jfont" href="#wiki-jfont">#</a> JFont Checker
-A small library that enables DataViva to detect which fonts the user’s browser/computer supports. Because SVG graphics cannot use a list of fonts to check when rendering (as CSS does), we need to find the best compatible font to use in the visualizations.
+##<a name="localforage" href="#wiki-localforage">#</a> localForage
+A library from Mozilla which allows for smart cross-browser local storage caching. DataViva caches all attribute data queries in local browser storage for faster visualizations.
 
-Full documentation can be found [here](http://derek1906.site50.net/works/jfont.php).
+Full documentation can be found [here](https://github.com/mozilla/localForage).
 
 ##<a name="redactor" href="#wiki-redactor">#</a> Redactor
 For the rich-text forms in the “Contact Us” page of DataViva, we use a library called Redactor. This enables easy HTML formatting of questions and replies, along with Portuguese translations for words such as “Bold” and “Italic”. Redactor requires jQuery to be installed for it to work, but is the only place in the entire site we need jQuery.
