@@ -4,7 +4,7 @@ The DataViva API is very closely related to the <a href="Database">database stru
 The basic strucutre for making either a rais (employment) or secex (exports) API call is very similar. The basic structure for any API call is as follows:
 
 ```html
-http://dataviva.info/DATASET/YEAR/BRA/FILTER_1/FILTER_2/
+http://en.dataviva.info/DATASET/YEAR/BRA/FILTER_1/FILTER_2/
 ```
 
 | Dataset| BRA      | FILTER 1   | FILTER 2    |
@@ -49,7 +49,7 @@ http://en.dataviva.info/sc/YEAR/LOCATION/show|all/COURSE_SC/
 ###Industries in Location
 |Year|Location|Industry|Occupation|
 |---|---|---|---|
-|<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/3/">bra_id</a>|<font color="#D14">show</font>|<font color="#1e347b">all</font>|
+|<a href="#data-year">year</a>|<a href="http://en.dataviva.info/about/classification/bra/3/">bra_id</a>|<font color="#D14">show</font>|<font color="#1e347b">all</font>|
 
 **Example**: Industries in Minas Gerais (2012)
 
@@ -58,14 +58,14 @@ http://en.dataviva.info/sc/YEAR/LOCATION/show|all/COURSE_SC/
 |2012|mg|<font color="#D14">show</font>|<font color="#1e347b">all</font>|
 
 ```html
-http://dataviva.info/rais/2012/4mg/show.5/all/
+http://en.dataviva.info/rais/2012/4mg/show.5/all/
 ```
 
 
 ###Industries in Location that Employ Occupation
 |Year|Location|Industry|Occupation|
 |---|---|---|---|
-|<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/3/">bra_id</a>|<font color="#D14">show</font>|<a href="http://dataviva.info/about/classification/cbo/1/">cbo_id</a>|
+|<a href="#data-year">year</a>|<a href="http://en.dataviva.info/about/classification/bra/3/">bra_id</a>|<font color="#D14">show</font>|<a href="http://en.dataviva.info/about/classification/cbo/1/">cbo_id</a>|
 
 **Example**: Industries in Minas Gerais that employ Biologists (2012)
 
@@ -74,14 +74,14 @@ http://dataviva.info/rais/2012/4mg/show.5/all/
 |2012|mg|<font color="#D14">show</font>|2211|
 
 ```html
-http://dataviva.info/rais/2012/4mg/show.5/2211/
+http://en.dataviva.info/rais/2012/4mg/show.5/2211/
 ```
 
 
 ###Occupations in Location
 |Year|Location|Industry|Occupation|
 |---|---|---|---|
-|<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/3/">bra_id</a>|<font color="#1e347b">all</font>|<font color="#D14">show</font>|
+|<a href="#data-year">year</a>|<a href="http://en.dataviva.info/about/classification/bra/3/">bra_id</a>|<font color="#1e347b">all</font>|<font color="#D14">show</font>|
 
 **Example**: Occupations in Minas Gerais (2012)
 
@@ -90,14 +90,14 @@ http://dataviva.info/rais/2012/4mg/show.5/2211/
 |2012|mg|<font color="#1e347b">all</font>|<font color="#D14">show</font>|
 
 ```html
-http://dataviva.info/rais/2012/4mg/all/show.4/
+http://en.dataviva.info/rais/2012/4mg/all/show.4/
 ```
 
 
 ###Occupations in Location Employed in an Industry
 |Year|Location|Industry|Occupation|
 |---|---|---|---|
-|<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/3/">bra_id</a>|<a href="http://dataviva.info/about/classification/cnae/1/">cnae_id</a>|<font color="#D14">show</font>|
+|<a href="#data-year">year</a>|<a href="http://en.dataviva.info/about/classification/bra/3/">bra_id</a>|<a href="http://en.dataviva.info/about/classification/cnae/1/">cnae_id</a>|<font color="#D14">show</font>|
 
 **Example**: Occupations in Minas Gerais employed in the Arts and Entertainment Industry (2012)
 
@@ -106,7 +106,7 @@ http://dataviva.info/rais/2012/4mg/all/show.4/
 |2012|mg|r90019|<font color="#D14">show</font>|
 
 ```html
-http://dataviva.info/rais/2012/4mg/r90019/show.4/
+http://en.dataviva.info/rais/2012/4mg/r90019/show.4/
 ```
 
 ###Industrial Activity in a Location
@@ -121,7 +121,7 @@ http://dataviva.info/rais/2012/4mg/r90019/show.4/
 |2012|<font color="#D14">4mg.show.9</font>|<font color="#1e347b">all</font>|<font color="#1e347b">all</font>|
 
 ```html
-http://dataviva.info/rais/2012/4mg.show.9/all/all/
+http://en.dataviva.info/rais/2012/4mg.show.9/all/all/
 ```
 
 ###Industrial Activity in a Location
@@ -136,13 +136,13 @@ http://dataviva.info/rais/2012/4mg.show.9/all/all/
 |2012|<font color="#D14">4mg.show.9</font>|<font color="#1e347b">all</font>|<font color="#1e347b">all</font>|
 
 ```html
-http://dataviva.info/rais/2012/4mg.show.9/all/all/
+http://en.dataviva.info/rais/2012/4mg.show.9/all/all/
 ```
 
 ###Locations with a Specified Industrial Activity
 |Year|Location|Industry|Occupation|
 |---|---|---|---|
-|<a href="#data-year">year</a>|<font color="#D14">show</font>|<a href="http://dataviva.info/about/classification/cnae/1/">cnae_id</a>|<font color="#1e347b">all</font>|
+|<a href="#data-year">year</a>|<font color="#D14">show</font>|<a href="http://en.dataviva.info/about/classification/cnae/1/">cnae_id</a>|<font color="#1e347b">all</font>|
 
 **Example**: Municipalities in Minas Gerais that have the Arts and Entertainment Industry (2012)
 
@@ -151,13 +151,13 @@ http://dataviva.info/rais/2012/4mg.show.9/all/all/
 |2012|<font color="#D14">4mg.show.9</font>|r90019|<font color="#1e347b">all</font>|
 
 ```html
-http://dataviva.info/rais/2012/4mg.show.9/r90019/all/
+http://en.dataviva.info/rais/2012/4mg.show.9/r90019/all/
 ```
 
 ###Locations that Employ a Specified Occupation
 |Year|Location|Industry|Occupation|
 |---|---|---|---|
-|<a href="#data-year">year</a>|<font color="#D14">show</font>|<font color="#1e347b">all</font>|<a href="http://dataviva.info/about/classification/cbo/1/">cbo_id</a>|
+|<a href="#data-year">year</a>|<font color="#D14">show</font>|<font color="#1e347b">all</font>|<a href="http://en.dataviva.info/about/classification/cbo/1/">cbo_id</a>|
 
 **Example**: Municipalities in Minas Gerais that employ Biologists (2012)
 
@@ -166,13 +166,13 @@ http://dataviva.info/rais/2012/4mg.show.9/r90019/all/
 |2012|<font color="#D14">4mg.show.9</font>|<font color="#1e347b">all</font>|2211|
 
 ```html
-http://dataviva.info/rais/2012/4mg.show.9/all/2211/
+http://en.dataviva.info/rais/2012/4mg.show.9/all/2211/
 ```
 
 ###Locations that Employ a Specified Occupation in a Specified Industry
 |Year|Location|Industry|Occupation|
 |---|---|---|---|
-|<a href="#data-year">year</a>|<font color="#D14">show</font>|<a href="http://dataviva.info/about/classification/cnae/1/">cnae_id</a>|<a href="http://dataviva.info/about/classification/cbo/1/">cbo_id</a>|
+|<a href="#data-year">year</a>|<font color="#D14">show</font>|<a href="http://en.dataviva.info/about/classification/cnae/1/">cnae_id</a>|<a href="http://en.dataviva.info/about/classification/cbo/1/">cbo_id</a>|
 
 **Example**: Municipalities in Minas Gerais that employ Biologists in the Arts and Entertainment Industry (2012)
 
@@ -181,7 +181,7 @@ http://dataviva.info/rais/2012/4mg.show.9/all/2211/
 |2012|<font color="#D14">4mg.show.9</font>|r90019|2211|
 
 ```html
-http://dataviva.info/rais/2012/4mg.show.9/r90019/2211/
+http://en.dataviva.info/rais/2012/4mg.show.9/r90019/2211/
 ```
 
 #<a name="secex-examples" href="#secex-examples">#</a> Secex Examples
@@ -189,7 +189,7 @@ http://dataviva.info/rais/2012/4mg.show.9/r90019/2211/
 ###Exports of Location
 |Year|Location|Product|Trade Partner|
 |---|---|---|---|
-|<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/3/">bra_id</a>|<font color="#D14">show</font>|<font color="#1e347b">all</font>|
+|<a href="#data-year">year</a>|<a href="http://en.dataviva.info/about/classification/bra/3/">bra_id</a>|<font color="#D14">show</font>|<font color="#1e347b">all</font>|
 
 **Example**: Exports of Minas Gerais (2012)
 
@@ -198,14 +198,14 @@ http://dataviva.info/rais/2012/4mg.show.9/r90019/2211/
 |2012|mg|<font color="#D14">show</font>|<font color="#1e347b">all</font>|
 
 ```html
-http://dataviva.info/rais/2012/4mg/show.6/all/
+http://en.dataviva.info/rais/2012/4mg/show.6/all/
 ```
 
 
 ###Exports of Location to Trade Partner
 |Year|Location|Product|Trade Partner|
 |---|---|---|---|
-|<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/3/">bra_id</a>|<font color="#D14">show</font>|<a href="http://dataviva.info/about/classification/wld/2/">wld_id</a>|
+|<a href="#data-year">year</a>|<a href="http://en.dataviva.info/about/classification/bra/3/">bra_id</a>|<font color="#D14">show</font>|<a href="http://en.dataviva.info/about/classification/wld/2/">wld_id</a>|
 
 **Example**: Exports of Minas Gerais to China (2012)
 
@@ -214,14 +214,14 @@ http://dataviva.info/rais/2012/4mg/show.6/all/
 |2012|mg|<font color="#D14">show</font>|aschn|
 
 ```html
-http://dataviva.info/rais/2012/4mg/show.6/aschn/
+http://en.dataviva.info/rais/2012/4mg/show.6/aschn/
 ```
 
 
 ###Export Destinations of Location
 |Year|Location|Product|Trade Partner|
 |---|---|---|---|
-|<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/3/">bra_id</a>|<font color="#1e347b">all</font>|<font color="#D14">show</font>|
+|<a href="#data-year">year</a>|<a href="http://en.dataviva.info/about/classification/bra/3/">bra_id</a>|<font color="#1e347b">all</font>|<font color="#D14">show</font>|
 
 **Example**: Export Destinations of Minas Gerais (2012)
 
@@ -230,13 +230,13 @@ http://dataviva.info/rais/2012/4mg/show.6/aschn/
 |2012|mg|<font color="#1e347b">all</font>|<font color="#D14">show</font>|
 
 ```html
-http://dataviva.info/rais/2012/4mg/all/show.5/
+http://en.dataviva.info/rais/2012/4mg/all/show.5/
 ```
 
 ###Export Destinations of Product from a Location
 |Year|Location|Product|Trade Partner|
 |---|---|---|---|
-|<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/3/">bra_id</a>|<a href="http://dataviva.info/about/classification/hs/2/">hs_id</a>|<font color="#D14">show</font>|
+|<a href="#data-year">year</a>|<a href="http://en.dataviva.info/about/classification/bra/3/">bra_id</a>|<a href="http://en.dataviva.info/about/classification/hs/2/">hs_id</a>|<font color="#D14">show</font>|
 
 **Example**: Export Destinations of Cars from Minas Gerais (2012)
 
@@ -245,7 +245,7 @@ http://dataviva.info/rais/2012/4mg/all/show.5/
 |2012|mg|178703|<font color="#D14">show</font>|
 
 ```html
-http://dataviva.info/rais/2012/4mg/178703/show.5/
+http://en.dataviva.info/rais/2012/4mg/178703/show.5/
 ```
 
 ###Exports of Location Showing Locations
@@ -260,13 +260,13 @@ http://dataviva.info/rais/2012/4mg/178703/show.5/
 |2012|4mg.show.9|<font color="#1e347b">all</font>|<font color="#1e347b">all</font>|
 
 ```html
-http://dataviva.info/rais/2012/4mg.show.9/all/all/
+http://en.dataviva.info/rais/2012/4mg.show.9/all/all/
 ```
 
 ###Exports of Product by Locations
 |Year|Location|Product|Trade Partner|
 |---|---|---|---|
-|<a href="#data-year">year</a>|<font color="#D14">show</font>|<a href="http://dataviva.info/about/classification/hs/2/">hs_id</a>|<font color="#1e347b">all</font>|
+|<a href="#data-year">year</a>|<font color="#D14">show</font>|<a href="http://en.dataviva.info/about/classification/hs/2/">hs_id</a>|<font color="#1e347b">all</font>|
 
 **Example**: Municipalities in Minas Gerais that export Cars (2012)
 
@@ -275,13 +275,13 @@ http://dataviva.info/rais/2012/4mg.show.9/all/all/
 |2012|4mg.show.9|178703|<font color="#1e347b">all</font>|
 
 ```html
-http://dataviva.info/rais/2012/4mg.show.9/178703/all/
+http://en.dataviva.info/rais/2012/4mg.show.9/178703/all/
 ```
 
 ###Locations that Export to Destination
 |Year|Location|Product|Trade Partner|
 |---|---|---|---|
-|<a href="#data-year">year</a>|<font color="#D14">show</font>|<font color="#1e347b">all</font>|<a href="http://dataviva.info/about/classification/wld/2/">wld_id</a>|
+|<a href="#data-year">year</a>|<font color="#D14">show</font>|<font color="#1e347b">all</font>|<a href="http://en.dataviva.info/about/classification/wld/2/">wld_id</a>|
 
 **Example**: Municipalities in Minas Gerais that export to China (2012)
 
@@ -290,13 +290,13 @@ http://dataviva.info/rais/2012/4mg.show.9/178703/all/
 |2012|4mg.show.9|<font color="#1e347b">all</font>|aschn|
 
 ```html
-http://dataviva.info/rais/2012/4mg.show.9/all/aschn/
+http://en.dataviva.info/rais/2012/4mg.show.9/all/aschn/
 ```
 
 ###Locations that Export Product to Destination
 |Year|Location|Product|Trade Partner|
 |---|---|---|---|
-|<a href="#data-year">year</a>|<font color="#D14">show</font>|<a href="http://dataviva.info/about/classification/hs/2/">hs_id</a>|<a href="http://dataviva.info/about/classification/wld/2/">wld_id</a>|
+|<a href="#data-year">year</a>|<font color="#D14">show</font>|<a href="http://en.dataviva.info/about/classification/hs/2/">hs_id</a>|<a href="http://en.dataviva.info/about/classification/wld/2/">wld_id</a>|
 
 **Example**: Municipalities in Minas Gerais that export Cars to China (201
 
@@ -305,15 +305,15 @@ http://dataviva.info/rais/2012/4mg.show.9/all/aschn/
 |2012|4mg.show.9|178703|aschn|
 
 ```html
-http://dataviva.info/rais/2012/4mg.show.9/178703/aschn/
+http://en.dataviva.info/rais/2012/4mg.show.9/178703/aschn/
 ```
 
 #<a name="hedu-examples" href="#hedu-examples">#</a> Higher Education Examples
 
-###Industries in Location
+###Universities in Location
 |Year|Location|University|Course|
 |---|---|---|---|
-|<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/3/">bra_id</a>|<font color="#D14">show</font>|<font color="#1e347b">all</font>|
+|<a href="#data-year">year</a>|<a href="http://en.dataviva.info/about/classification/bra/3/">bra_id</a>|<font color="#D14">show</font>|<font color="#1e347b">all</font>|
 
 **Example**: Universities in Minas Gerais (2012)
 
@@ -322,31 +322,61 @@ http://dataviva.info/rais/2012/4mg.show.9/178703/aschn/
 |2012|4mg|<font color="#D14">show</font>|<font color="#1e347b">all</font>|
 
 ```html
-http://dataviva.info/hedu/2012/4mg/show/all/
+http://en.dataviva.info/hedu/2012/4mg/show/all/
+```
+
+###Courses (majors) Taught at a University
+|Year|Location|University|Course|
+|---|---|---|---|
+|<a href="#data-year">year</a>|<a href="http://en.dataviva.info/about/classification/bra/3/">bra_id</a>|<a href="http://en.dataviva.info/about/classification/university/5/">university_id</a>|<font color="#D14">show</font>|
+
+**Example**: Courses (Majors) taught at UFMG (Universidade de Minas Gerais) in 2012
+
+|Year|Location|University|Course|
+|---|---|---|---|
+|2012|4mg|00575|<font color="#D14">show</font>|
+
+```html
+http://en.dataviva.info/hedu/2012/4mg/00575/show/
+```
+
+###Universities in a Location That Have a Course (Major)
+|Year|Location|University|Course|
+|---|---|---|---|
+|<a href="#data-year">year</a>|<a href="http://en.dataviva.info/about/classification/bra/3/">bra_id</a>|<font color="#D14">show</font>|<a href="http://en.dataviva.info/about/classification/course_hedu/6/">course_hedu_id</a>|
+
+**Example**: Universities in Minas Gerais that have a specified Course (major)
+
+|Year|Location|University|Course|
+|---|---|---|---|
+|2012|4mg|<font color="#D14">show</font>|142P01|
+
+```html
+http://en.dataviva.info/hedu/2012/4mg/show/142P01/
 ```
 
 #<a name="sc-examples" href="#sc-examples">#</a> School Census Examples
 
-###Industries in Location
+###Courses in Location
 |Year|Location|School|Course|
 |---|---|---|---|
-|<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/3/">bra_id</a>|<font color="#D14">show</font>|<font color="#1e347b">all</font>|
+|<a href="#data-year">year</a>|<a href="http://en.dataviva.info/about/classification/bra/3/">bra_id</a>|<font color="#D14">show</font>|<font color="#1e347b">all</font>|
 
-**Example**: Schools in Minas Gerais (2012)
+**Example**: Courses in Minas Gerais (2012)
 
 |Year|Location|School|Course|
 |---|---|---|---|
-|2012|4mg|<font color="#D14">show</font>|<font color="#1e347b">all</font>|
+|2012|4mg|<font color="#D14">all</font>|<font color="#1e347b">show</font>|
 
 ```html
-http://dataviva.info/hedu/2012/4mg/show/all/
+http://en.dataviva.info/sc/2012/4mg/al/show/
 ```
 
 #<a name="call-structure-attr" href="#call-structure-attr">#</a> Call Structure (Attr Queries)
 To reduce redundancy in the data queries (shown above), only the IDs of the entities are returned. Thus, the user may be interested in building a lookup dictionary of meta data for any attributes returned by their data query. The Attr API includes the ability to look up individual records (e.g. What is the name for the HS product with the ID 010101?), a filtered set of records (e.g. what are all of the 2 digit HS products?) or all of them. The sample data call structure is shown below:
 
 ```html
-http://dataviva.info/attrs/ATTR_TYPE/ID:OPTIONAL/
+http://en.dataviva.info/attrs/ATTR_TYPE/ID:OPTIONAL/
 ```
 
 
@@ -371,7 +401,7 @@ bra
 |bra|4mg.show.9|
 
 ```html
-http://dataviva.info/attrs/bra/4mg.show.9/
+http://en.dataviva.info/attrs/bra/4mg.show.9/
 ```
 
 **Example**: All of the States in Brazil
@@ -381,7 +411,7 @@ http://dataviva.info/attrs/bra/4mg.show.9/
 |bra|show.2|
 
 ```html
-http://dataviva.info/attrs/bra/show.2/
+http://en.dataviva.info/attrs/bra/show.2/
 ```
 
 ###Industries (CNAE)
@@ -403,7 +433,7 @@ cnae
 |cnae|a.show.6|
 
 ```html
-http://dataviva.info/attrs/cnae/a.show.6/
+http://en.dataviva.info/attrs/cnae/a.show.6/
 ```
 
 **Example**: All Divisions
@@ -413,7 +443,7 @@ http://dataviva.info/attrs/cnae/a.show.6/
 |cnae|show.3|
 
 ```html
-http://dataviva.info/attrs/cnae/show.3/
+http://en.dataviva.info/attrs/cnae/show.3/
 ```
 
 ###Occupations (CBO)
@@ -435,7 +465,7 @@ cbo
 |cbo|3.show.4|
 
 ```html
-http://dataviva.info/attrs/cbo/3.show.4/
+http://en.dataviva.info/attrs/cbo/3.show.4/
 ```
 
 **Example**: All Occupations at All Levels of Nesting
@@ -445,7 +475,7 @@ http://dataviva.info/attrs/cbo/3.show.4/
 |cbo||
 
 ```html
-http://dataviva.info/attrs/cbo/
+http://en.dataviva.info/attrs/cbo/
 ```
 
 ###Products (HS)
@@ -467,7 +497,7 @@ hs
 |hs|05.show.6|
 
 ```html
-http://dataviva.info/attrs/hs/05.show.6/
+http://en.dataviva.info/attrs/hs/05.show.6/
 ```
 
 **Example**: All Sections
@@ -477,7 +507,7 @@ http://dataviva.info/attrs/hs/05.show.6/
 |hs|show.2|
 
 ```html
-http://dataviva.info/attrs/hs/show.2/
+http://en.dataviva.info/attrs/hs/show.2/
 ```
 
 ###Countries (WLD)
@@ -499,7 +529,7 @@ wld
 |wld|sa.show.5|
 
 ```html
-http://dataviva.info/attrs/wld/sa.show.5/
+http://en.dataviva.info/attrs/wld/sa.show.5/
 ```
 
 **Example**: All Countries
@@ -509,5 +539,5 @@ http://dataviva.info/attrs/wld/sa.show.5/
 |wld|show.5|
 
 ```html
-http://dataviva.info/attrs/wld/show.5/
+http://en.dataviva.info/attrs/wld/show.5/
 ```
