@@ -541,3 +541,89 @@ http://en.dataviva.info/attrs/wld/sa.show.5/
 ```html
 http://en.dataviva.info/attrs/wld/show.5/
 ```
+
+###Universities (UNIVERSITY)
+
+**ATTR_TYPE:**
+
+university
+
+**Depths:**
+
+|5 Digit|
+|---|
+|University|
+
+**Example**: All Universities
+
+|Attr Type|
+|---|
+|university|
+
+```html
+http://en.dataviva.info/attrs/university/
+```
+
+###Majors (COURSE_HEDU)
+
+**ATTR_TYPE:**
+
+course_hedu
+
+**Depths:**
+
+|2 Digit|6 Digit|
+|---|---|
+|Field|Major|
+
+**Example**: Majors in Humanities
+
+|Attr Type|ID|
+|---|---|
+|course_hedu|22.show.6|
+
+```html
+http://en.dataviva.info/attrs/course_hedu/22.show.6/
+```
+
+**Example**: All Majors
+
+|Attr Type|ID|
+|---|---|
+|course_hedu|show.6|
+
+```html
+http://en.dataviva.info/attrs/course_hedu/show.6/
+```
+
+###Basic Courses (COURSE_SC)
+
+**ATTR_TYPE:**
+
+course_sc
+
+**Depths:**
+
+|2 Digit|6 Digit|
+|---|---|
+|Field|Course|
+
+**Example**: Courses in Business and Management
+
+|Attr Type|ID|
+|---|---|
+|course_sc|04.show.6|
+
+```html
+http://en.dataviva.info/attrs/course_sc/04.show.6/
+```
+
+**Example**: All Majors
+
+|Attr Type|ID|
+|---|---|
+|course_sc|show.6|
+
+```html
+http://en.dataviva.info/attrs/course_sc/04.show.6/
+```
