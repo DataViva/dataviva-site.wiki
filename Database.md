@@ -25,7 +25,7 @@ There are 4 tables that store data regarding Brazilian Locations.
 ###General Attributes
 > **MySQL Table:** attrs_bra
 
-**DataViva** uses a custom nested ID structure for Brazilian Locations. Out of 9 digits, each 2 digits represent a different level of nesting: State, Mesoregion, Microregion, Municipality. In addition, Minas Gerais has planning regions that use the following format: **mgplr##**
+**DataViva** uses a custom nested ID structure for Brazilian Locations. Out of 9 digits, each 2 digits represent a different level of nesting: Region, State, Mesoregion, Microregion, Municipality.
 
 |Key|Description|
 |---|---|
