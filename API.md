@@ -618,12 +618,12 @@ course_sc
 http://en.dataviva.info/attrs/course_sc/04.show.6/
 ```
 
-**Example**: All Majors
+**Example**: All Courses
 
 |Attr Type|ID|
 |---|---|
 |course_sc|show.6|
 
 ```html
-http://en.dataviva.info/attrs/course_sc/04.show.6/
+http://en.dataviva.info/attrs/course_sc/show.6/
 ```
