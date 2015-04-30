@@ -1,14 +1,37 @@
 The DataViva API is very closely related to the <a href="Database">database structure</a>. The URL path strucuture mirrors both the <a href="Database#wiki-rais">rais YBIO</a> and <a href="Database#wiki-secex">secex YBPW</a> tables.
 
 #<a name="call-structure-data" href="#call-structure-data">#</a> Call Structure (Data Queries)
-The basic strucutre for making either a rais (employment) or secex (exports) API call is very similar. For rais the strucutre is as follows:
+The basic strucutre for making either a rais (employment) or secex (exports) API call is very similar. The basic structure for any API call is as follows:
 
 ```html
-http://dataviva.info/rais/YEAR/LOCATION/INDUSTRY/OCCUPATION/
+http://dataviva.info/DATASET/YEAR/BRA/FILTER_1/FILTER_2/
 ```
 
+| Dataset| BRA      | FILTER 1   | FILTER 2    |
+|--------|----------|------------|-------------|
+| SECEX  | all      | [hs](http://en.dataviva.info/about/classification/hs/6/)| [wld](http://en.dataviva.info/about/classification/wld/5/)|
+| RAIS   | all      | [cnae](http://en.dataviva.info/about/classification/cnae/6/)| [cbo](http://en.dataviva.info/about/classification/cbo/4/)|
+| HEDU   | all      | [university](http://en.dataviva.info/about/classification/university/5/) | [course_hedu](http://en.dataviva.info/about/classification/course_hedu/6/) |
+| SC     | all      | school (show&#124;all) |[course_sc](http://en.dataviva.info/about/classification/course_sc/5/) |
+
+**SECEX (Exports and Imports)**
 ```html
-http://dataviva.info/secex/YEAR/LOCATION/PRODUCT/DESTINATION/
+http://en.dataviva.info/secex/YEAR/LOCATION/PRODUCT/DESTINATION/
+```
+
+**RAIS (Employment and Wages)**
+```html
+http://en.dataviva.info/rais/YEAR/LOCATION/INDUSTRY/OCCUPATION/
+```
+
+**HEDU (Higher Education)**
+```html
+http://en.dataviva.info/hedu/YEAR/LOCATION/UNIVERSITY/COURSE_HEDU/
+```
+
+**SC (School Census)**
+```html
+http://en.dataviva.info/sc/YEAR/LOCATION/show|all/COURSE_SC/
 ```
 
 ##Reserved Words
