@@ -345,14 +345,14 @@ http://en.dataviva.info/hedu/2012/4mg/00575/show/
 |---|---|---|---|
 |<a href="#data-year">year</a>|<a href="http://en.dataviva.info/about/classification/bra/3/">bra_id</a>|<font color="#D14">show</font>|<a href="http://en.dataviva.info/about/classification/course_hedu/6/">course_hedu_id</a>|
 
-**Example**: Universities in Minas Gerais that have a specified Course (major)
+**Example**: Universities in Minas Gerais that teach Computer Science
 
 |Year|Location|University|Course|
 |---|---|---|---|
-|2012|4mg|<font color="#D14">show</font>|142P01|
+|2012|4mg|<font color="#D14">show</font>|481C01|
 
 ```html
-http://en.dataviva.info/hedu/2012/4mg/show/142P01/
+http://en.dataviva.info/hedu/2012/4mg/show/481C01/
 ```
 
 #<a name="sc-examples" href="#sc-examples">#</a> School Census Examples
