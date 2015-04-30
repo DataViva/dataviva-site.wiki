@@ -55,10 +55,10 @@ http://en.dataviva.info/sc/YEAR/LOCATION/show|all/COURSE_SC/
 
 |Year|Location|Industry|Occupation|
 |---|---|---|---|
-|2012|mg|<font color="#D14">show</font>|<font color="#1e347b">all</font>|
+|2012|4mg|<font color="#D14">show</font>|<font color="#1e347b">all</font>|
 
 ```html
-http://en.dataviva.info/rais/2012/4mg/show.5/all/
+http://en.dataviva.info/rais/2012/4mg/show.6/all/
 ```
 
 
@@ -71,10 +71,10 @@ http://en.dataviva.info/rais/2012/4mg/show.5/all/
 
 |Year|Location|Industry|Occupation|
 |---|---|---|---|
-|2012|mg|<font color="#D14">show</font>|2211|
+|2012|4mg|<font color="#D14">show</font>|2211|
 
 ```html
-http://en.dataviva.info/rais/2012/4mg/show.5/2211/
+http://en.dataviva.info/rais/2012/4mg/show.6/2211/
 ```
 
 
@@ -87,7 +87,7 @@ http://en.dataviva.info/rais/2012/4mg/show.5/2211/
 
 |Year|Location|Industry|Occupation|
 |---|---|---|---|
-|2012|mg|<font color="#1e347b">all</font>|<font color="#D14">show</font>|
+|2012|4mg|<font color="#1e347b">all</font>|<font color="#D14">show</font>|
 
 ```html
 http://en.dataviva.info/rais/2012/4mg/all/show.4/
