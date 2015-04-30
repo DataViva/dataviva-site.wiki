@@ -49,7 +49,7 @@
 	* [TopoJSON](wiki/Client#wiki-topojson)
 	* [Queue.js](wiki/Client#wiki-queue)
 	* [Leon](wiki/Client#wiki-leon)
-	* [JFont Checker](wiki/Client#wiki-jfont)
+	* [localForage](wiki/Client#wiki-localforage)
 	* [Redactor](wiki/Client#wiki-redactor)
 	* [JQuery](wiki/Client#wiki-jquery)
 	* [Modernizr](wiki/Client#wiki-modernizr)
