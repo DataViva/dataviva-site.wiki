@@ -158,19 +158,40 @@ The attribute search table is a table meant to facilitate rapid querying of Data
 |Key|Description|
 |---|---|
 |id|The main ID used site-wide, matching "university_id" in the various data tables.|
-|name_en|The shortened English name for a University.|
-|desc_en|The longer English name for a University.|
+|name_en|The shortened English name for the University.|
+|desc_en|The longer English name for the University.|
 |keywords_en|Comma separated English keywords that help searching.|
-|name_pt|The shortened Portuguese name for an University.|
-|desc_pt|The longer Portuguese name for an University.|
+|name_pt|The shortened Portuguese name for the University.|
+|desc_pt|The longer Portuguese name for the University.|
 |keywords_en|Comma separated Portuguese keywords that help searching.|
-|gender_pt|The Portuguese gender for an University.|
-|plural_pt|Whether an Occupation name is plural in Portuguese.|
+|gender_pt|The Portuguese gender for the University.|
+|plural_pt|Whether the University name is plural in Portuguese.|
 |article_pt|Whether the Portuguese name requires an article when conjugated in a sentence.|
 |color|The DataViva generated color to represent this University.|
 |school_type_id|Represents the type of funding model for the University.|
 |school_type_en|Represents the English name for the type of funding model for the University.|
 |school_type_pt|Represents the Portuguese name for the type of funding model for the University.|
+
+##<a name="attrsschool" href="#wiki-attrsschool">#</a> Schools
+> **MySQL Table:** attrs_school
+
+|Key|Description|
+|---|---|
+|id|The main ID used site-wide, matching "school_id" in the various data tables.|
+|name_en|The shortened English name for the School.|
+|desc_en|The longer English name for the School.|
+|keywords_en|Comma separated English keywords that help searching.|
+|name_pt|The shortened Portuguese name for the School.|
+|desc_pt|The longer Portuguese name for the School.|
+|keywords_en|Comma separated Portuguese keywords that help searching.|
+|gender_pt|The Portuguese gender for the School.|
+|plural_pt|Whether the School name is plural in Portuguese.|
+|article_pt|Whether the Portuguese name requires an article when conjugated in a sentence.|
+|color|The DataViva generated color to represent this School.|
+|is_vocational|Flag indicating whether the given school offers vocational courses.|
+|school_type_id|Represents the type of funding model for the School.|
+|school_type_en|Represents the English name for the type of funding model for the School.|
+|school_type_pt|Represents the Portuguese name for the type of funding model for the School.|
 
 #<a name="data" href="#wiki-data">#</a> Data Tables
 Each disaggregate data table has different combinations of keys, calculations, and aggregations. These following charts show which variables are present in each table.
