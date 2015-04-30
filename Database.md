@@ -137,6 +137,20 @@ In **DataViva**, the first 2 digits of a Trade Partner's ID represent it's conti
 |article_pt|Whether the Portuguese name requires an article when conjugated in a sentence.|
 |color|The DataViva generated color to represent this Trade Partner.|
 
+###<a name="attrssearch" href="#wiki-attrssearch">#</a> Attribute Search
+> **MySQL Table:** attrs_search
+
+The attribute search table is a table meant to facilitate rapid querying of DataViva's core attribute types (locations, occupations, industries, higher education courses, school census courses, products, universities, and trade partners). 
+
+|Key|Description|
+|---|---|
+|id|The main ID used site-wide in the various data tables.|
+|weight|Standard score of this id relative to its nesting level (based on a metric such as exports or enrollment).|
+|kind|The type of attribute.|
+|name_en|The English name for the attribute.|
+|name_pt|The Portuguese name for the attribute.|
+|color|The DataViva generated color to represent the attribute.|
+
 #<a name="data" href="#wiki-data">#</a> Data Tables
 Each disaggregate data table has different combinations of keys, calculations, and aggregations. These following charts show which variables are present in each table.
 
