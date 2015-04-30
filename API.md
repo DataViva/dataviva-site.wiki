@@ -103,7 +103,7 @@ http://en.dataviva.info/rais/2012/4mg/all/show.4/
 
 |Year|Location|Industry|Occupation|
 |---|---|---|---|
-|2012|mg|r90019|<font color="#D14">show</font>|
+|2012|4mg|r90019|<font color="#D14">show</font>|
 
 ```html
 http://en.dataviva.info/rais/2012/4mg/r90019/show.4/
@@ -195,7 +195,7 @@ http://en.dataviva.info/rais/2012/4mg.show.9/r90019/2211/
 
 |Year|Location|Product|Trade Partner|
 |---|---|---|---|
-|2012|mg|<font color="#D14">show</font>|<font color="#1e347b">all</font>|
+|2012|4mg|<font color="#D14">show</font>|<font color="#1e347b">all</font>|
 
 ```html
 http://en.dataviva.info/rais/2012/4mg/show.6/all/
@@ -211,7 +211,7 @@ http://en.dataviva.info/rais/2012/4mg/show.6/all/
 
 |Year|Location|Product|Trade Partner|
 |---|---|---|---|
-|2012|mg|<font color="#D14">show</font>|aschn|
+|2012|4mg|<font color="#D14">show</font>|aschn|
 
 ```html
 http://en.dataviva.info/rais/2012/4mg/show.6/aschn/
@@ -227,7 +227,7 @@ http://en.dataviva.info/rais/2012/4mg/show.6/aschn/
 
 |Year|Location|Product|Trade Partner|
 |---|---|---|---|
-|2012|mg|<font color="#1e347b">all</font>|<font color="#D14">show</font>|
+|2012|4mg|<font color="#1e347b">all</font>|<font color="#D14">show</font>|
 
 ```html
 http://en.dataviva.info/rais/2012/4mg/all/show.5/
@@ -242,7 +242,7 @@ http://en.dataviva.info/rais/2012/4mg/all/show.5/
 
 |Year|Location|Product|Trade Partner|
 |---|---|---|---|
-|2012|mg|178703|<font color="#D14">show</font>|
+|2012|4mg|178703|<font color="#D14">show</font>|
 
 ```html
 http://en.dataviva.info/rais/2012/4mg/178703/show.5/
