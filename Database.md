@@ -151,6 +151,27 @@ The attribute search table is a table meant to facilitate rapid querying of Data
 |name_pt|The Portuguese name for the attribute.|
 |color|The DataViva generated color to represent the attribute.|
 
+
+##<a name="attrsuniversity" href="#wiki-attrsuniversity">#</a> Universities
+> **MySQL Table:** attrs_university
+
+|Key|Description|
+|---|---|
+|id|The main ID used site-wide, matching "university_id" in the various data tables.|
+|name_en|The shortened English name for a University.|
+|desc_en|The longer English name for a University.|
+|keywords_en|Comma separated English keywords that help searching.|
+|name_pt|The shortened Portuguese name for an University.|
+|desc_pt|The longer Portuguese name for an University.|
+|keywords_en|Comma separated Portuguese keywords that help searching.|
+|gender_pt|The Portuguese gender for an University.|
+|plural_pt|Whether an Occupation name is plural in Portuguese.|
+|article_pt|Whether the Portuguese name requires an article when conjugated in a sentence.|
+|color|The DataViva generated color to represent this University.|
+|school_type_id|Represents the type of funding model for the University.|
+|school_type_en|Represents the English name for the type of funding model for the University.|
+|school_type_pt|Represents the Portuguese name for the type of funding model for the University.|
+
 #<a name="data" href="#wiki-data">#</a> Data Tables
 Each disaggregate data table has different combinations of keys, calculations, and aggregations. These following charts show which variables are present in each table.
 
