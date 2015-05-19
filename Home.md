@@ -1,4 +1,4 @@
-#[API](wiki/Api)
+# [API](wiki/Api)
 * [Call Structure (Data Queries)](wiki/Api#wiki-call-structure-data)
 * [Rais Examples](wiki/Api#wiki-rais-examples)
 * [Secex Examples](wiki/Api#wiki-secex-examples)
@@ -7,7 +7,7 @@
 * [Call Structure (Attr Queries)](wiki/Api#wiki-call-structure-attr)
 * [Attr Examples](wiki/Api#wiki-attr-examples)
 
-#[Database Structure](wiki/Database)
+# [Database Structure](wiki/Database)
 * [Naming Convention](wiki/Database#wiki-names)
 * [Attribute Tables](wiki/Database#wiki-attrs)
 	* [Brazilian Locations](wiki/Database#wiki-attrsbra)
@@ -21,8 +21,10 @@
 	* [Higher Education](wiki/Database#wiki-hedu)
 	* [School Census](wiki/Database#wiki-sc)
 
-#[Data Scripts](wiki/Scripts)
-* [Documented on the dataviva-scripts wiki](https://github.com/DataViva/dataviva-scripts/wiki)
+# [Data Scripts](wiki/Scripts)
+If you would like to recreate the database directly from raw data, update the existing tables with new data, or add additional years data, we have created a separate repository that contains all of the scripts and calculations used to create the database tables.
+* [dataviva-scripts repository](https://github.com/DataViva/dataviva-scripts)
+* [dataviva-scripts wiki](https://github.com/DataViva/dataviva-scripts/wiki)
 
 
 #[Server Setup](wiki/Server)
