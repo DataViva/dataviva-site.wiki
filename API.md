@@ -1,7 +1,7 @@
 The DataViva API is very closely related to the <a href="Database">database structure</a>. The URL path strucuture mirrors both the <a href="Database#wiki-rais">rais YBIO</a> and <a href="Database#wiki-secex">secex YBPW</a> tables.
 
 #<a name="call-structure-data" href="#call-structure-data">#</a> Call Structure (Data Queries)
-The basic strucutre for making either a rais (employment) or secex (exports) API call is very similar. The basic structure for any API call is as follows:
+The basic structure for making all of the API calls is very similar across the various datasets. The variables are laid as follows:
 
 ```html
 http://en.dataviva.info/DATASET/YEAR/BRA/FILTER_1/FILTER_2/
