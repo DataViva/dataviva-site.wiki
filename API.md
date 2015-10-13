@@ -4,15 +4,15 @@ The DataViva API is very closely related to the <a href="Database">database stru
 The basic structure for making all of the API calls is very similar across the various datasets. The variables are laid as follows:
 
 ```html
-http://en.dataviva.info/DATASET/YEAR/BRA/FILTER_1/FILTER_2/
+http://en.dataviva.info/DATASET/YEAR/LOCATION/FILTER_1/FILTER_2/
 ```
 
-| Dataset| BRA      | FILTER 1   | FILTER 2    |
+| Dataset| LOCATION      | FILTER 1   | FILTER 2    |
 |--------|----------|------------|-------------|
-| SECEX  | all      | [hs](http://en.dataviva.info/about/classification/hs/6/)| [wld](http://en.dataviva.info/about/classification/wld/5/)|
-| RAIS   | all      | [cnae](http://en.dataviva.info/about/classification/cnae/6/)| [cbo](http://en.dataviva.info/about/classification/cbo/4/)|
-| HEDU   | all      | [university](http://en.dataviva.info/about/classification/university/5/) | [course_hedu](http://en.dataviva.info/about/classification/course_hedu/6/) |
-| SC     | all      | school (show&#124;all) |[course_sc](http://en.dataviva.info/about/classification/course_sc/5/) |
+| SECEX  | [bra](http://en.dataviva.info/about/classification/bra/3/) | [hs](http://en.dataviva.info/about/classification/hs/6/)| [wld](http://en.dataviva.info/about/classification/wld/5/)|
+| RAIS   | [bra](http://en.dataviva.info/about/classification/bra/3/) | [cnae](http://en.dataviva.info/about/classification/cnae/6/)| [cbo](http://en.dataviva.info/about/classification/cbo/4/)|
+| HEDU   | [bra](http://en.dataviva.info/about/classification/bra/3/) | [university](http://en.dataviva.info/about/classification/university/5/) | [course_hedu](http://en.dataviva.info/about/classification/course_hedu/6/) |
+| SC     | [bra](http://en.dataviva.info/about/classification/bra/3/) | school (show&#124;all) |[course_sc](http://en.dataviva.info/about/classification/course_sc/5/) |
 
 **SECEX (Exports and Imports)**
 ```html
