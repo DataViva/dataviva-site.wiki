@@ -1,6 +1,7 @@
 The DataViva API is very closely related to the <a href="Database">database structure</a>. The URL path strucuture mirrors both the <a href="Database#wiki-rais">rais YBIO</a> and <a href="Database#wiki-secex">secex YBPW</a> tables.
 
-#<a name="call-structure-data" href="#call-structure-data">#</a> Call Structure (Data Queries)
+## <a name="call-structure-data" href="#call-structure-data">Call Structure (Data Queries) </a>
+
 The basic structure for making all of the API calls is very similar across the various datasets. The variables are laid as follows:
 
 ```html
@@ -34,19 +35,19 @@ http://dataviva.info/hedu/YEAR/LOCATION/UNIVERSITY/COURSE_HEDU/
 http://dataviva.info/sc/YEAR/LOCATION/show|all/COURSE_SC/
 ```
 
-##Reserved Words
+## Reserved Words
 <font color="#D14">show</font>, <font color="#1e347b">all</font>
 
-##Qualifiers
+## Qualifiers
 |Qualifier|Usage|Example|Description|
 |---|---|---|---|
 | `_` |Joining multiple attributes.|`4mg_4sp`|Get data values for locations containing either Minas Gerais or Sāo Paulo.|
 | `show.depth` |Limit results to specified attribute depth.|`show.5`|Only return data for attributes whose length is 5 characters.|
 | `attr.show.depth` |Limit results to specified attribute depth within the specified attribute.|`4mg.show.9`|Only return data for attributes whose length is 9 characters (i.e. municipalities) within the state of Minas Gerais.|
 
-#<a name="rais-examples" href="#rais-examples">#</a> Rais Examples
+## <a name="rais-examples" href="#rais-examples"> Rais Examples</a>
 
-###Industries in Location
+### Industries in Location
 |Year|Location|Industry|Occupation|
 |---|---|---|---|
 |<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/3/">bra_id</a>|<font color="#D14">show</font>|<font color="#1e347b">all</font>|
@@ -62,7 +63,7 @@ http://dataviva.info/rais/2012/4mg/show.6/all/
 ```
 
 
-###Industries in Location that Employ Occupation
+### Industries in Location that Employ Occupation
 |Year|Location|Industry|Occupation|
 |---|---|---|---|
 |<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/3/">bra_id</a>|<font color="#D14">show</font>|<a href="http://dataviva.info/about/classification/cbo/1/">cbo_id</a>|
@@ -78,7 +79,7 @@ http://dataviva.info/rais/2012/4mg/show.6/2211/
 ```
 
 
-###Occupations in Location
+### Occupations in Location
 |Year|Location|Industry|Occupation|
 |---|---|---|---|
 |<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/3/">bra_id</a>|<font color="#1e347b">all</font>|<font color="#D14">show</font>|
@@ -94,7 +95,7 @@ http://dataviva.info/rais/2012/4mg/all/show.4/
 ```
 
 
-###Occupations in Location Employed in an Industry
+### Occupations in Location Employed in an Industry
 |Year|Location|Industry|Occupation|
 |---|---|---|---|
 |<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/3/">bra_id</a>|<a href="http://dataviva.info/about/classification/cnae/1/">cnae_id</a>|<font color="#D14">show</font>|
@@ -109,7 +110,7 @@ http://dataviva.info/rais/2012/4mg/all/show.4/
 http://dataviva.info/rais/2012/4mg/r90019/show.4/
 ```
 
-###Industrial Activity in a Location
+### Industrial Activity in a Location
 |Year|Location|Industry|Occupation|
 |---|---|---|---|
 |<a href="#data-year">year</a>|<font color="#D14">show</font>|<font color="#1e347b">all</font>|<font color="#1e347b">all</font>|
@@ -124,7 +125,7 @@ http://dataviva.info/rais/2012/4mg/r90019/show.4/
 http://dataviva.info/rais/2012/4mg.show.9/all/all/
 ```
 
-###Industrial Activity in a Location
+### Industrial Activity in a Location
 |Year|Location|Industry|Occupation|
 |---|---|---|---|
 |<a href="#data-year">year</a>|<font color="#D14">show</font>|<font color="#1e347b">all</font>|<font color="#1e347b">all</font>|
@@ -139,7 +140,7 @@ http://dataviva.info/rais/2012/4mg.show.9/all/all/
 http://dataviva.info/rais/2012/4mg.show.9/all/all/
 ```
 
-###Locations with a Specified Industrial Activity
+### Locations with a Specified Industrial Activity
 |Year|Location|Industry|Occupation|
 |---|---|---|---|
 |<a href="#data-year">year</a>|<font color="#D14">show</font>|<a href="http://dataviva.info/about/classification/cnae/1/">cnae_id</a>|<font color="#1e347b">all</font>|
@@ -154,7 +155,8 @@ http://dataviva.info/rais/2012/4mg.show.9/all/all/
 http://dataviva.info/rais/2012/4mg.show.9/r90019/all/
 ```
 
-###Locations that Employ a Specified Occupation
+### Locations that Employ a Specified Occupation
+
 |Year|Location|Industry|Occupation|
 |---|---|---|---|
 |<a href="#data-year">year</a>|<font color="#D14">show</font>|<font color="#1e347b">all</font>|<a href="http://dataviva.info/about/classification/cbo/1/">cbo_id</a>|
@@ -169,7 +171,7 @@ http://dataviva.info/rais/2012/4mg.show.9/r90019/all/
 http://dataviva.info/rais/2012/4mg.show.9/all/2211/
 ```
 
-###Locations that Employ a Specified Occupation in a Specified Industry
+### Locations that Employ a Specified Occupation in a Specified Industry
 |Year|Location|Industry|Occupation|
 |---|---|---|---|
 |<a href="#data-year">year</a>|<font color="#D14">show</font>|<a href="http://dataviva.info/about/classification/cnae/1/">cnae_id</a>|<a href="http://dataviva.info/about/classification/cbo/1/">cbo_id</a>|
@@ -184,9 +186,9 @@ http://dataviva.info/rais/2012/4mg.show.9/all/2211/
 http://dataviva.info/rais/2012/4mg.show.9/r90019/2211/
 ```
 
-#<a name="secex-examples" href="#secex-examples">#</a> Secex Examples
+## <a name="secex-examples" href="#secex-examples"> Secex Examples</a>
 
-###Exports of Location
+### Exports of Location
 |Year|Location|Product|Trade Partner|
 |---|---|---|---|
 |<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/3/">bra_id</a>|<font color="#D14">show</font>|<font color="#1e347b">all</font>|
@@ -202,7 +204,7 @@ http://dataviva.info/rais/2012/4mg/show.6/all/
 ```
 
 
-###Exports of Location to Trade Partner
+### Exports of Location to Trade Partner
 |Year|Location|Product|Trade Partner|
 |---|---|---|---|
 |<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/3/">bra_id</a>|<font color="#D14">show</font>|<a href="http://dataviva.info/about/classification/wld/2/">wld_id</a>|
@@ -218,7 +220,7 @@ http://dataviva.info/rais/2012/4mg/show.6/aschn/
 ```
 
 
-###Export Destinations of Location
+### Export Destinations of Location
 |Year|Location|Product|Trade Partner|
 |---|---|---|---|
 |<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/3/">bra_id</a>|<font color="#1e347b">all</font>|<font color="#D14">show</font>|
@@ -233,7 +235,7 @@ http://dataviva.info/rais/2012/4mg/show.6/aschn/
 http://dataviva.info/rais/2012/4mg/all/show.5/
 ```
 
-###Export Destinations of Product from a Location
+### Export Destinations of Product from a Location
 |Year|Location|Product|Trade Partner|
 |---|---|---|---|
 |<a href="#data-year">year</a>|<a href="http://en.dataviva.info/about/classification/bra/3/">bra_id</a>|<a href="http://dataviva.info/about/classification/hs/2/">hs_id</a>|<font color="#D14">show</font>|
@@ -248,7 +250,7 @@ http://dataviva.info/rais/2012/4mg/all/show.5/
 http://dataviva.info/rais/2012/4mg/178703/show.5/
 ```
 
-###Exports of Location Showing Locations
+### Exports of Location Showing Locations
 |Year|Location|Product|Trade Partner|
 |---|---|---|---|
 |<a href="#data-year">year</a>|<font color="#D14">show</font>|<font color="#1e347b">all</font>|<font color="#1e347b">all</font>|
@@ -263,7 +265,7 @@ http://dataviva.info/rais/2012/4mg/178703/show.5/
 http://dataviva.info/rais/2012/4mg.show.9/all/all/
 ```
 
-###Exports of Product by Locations
+### Exports of Product by Locations
 |Year|Location|Product|Trade Partner|
 |---|---|---|---|
 |<a href="#data-year">year</a>|<font color="#D14">show</font>|<a href="http://dataviva.info/about/classification/hs/2/">hs_id</a>|<font color="#1e347b">all</font>|
@@ -278,7 +280,7 @@ http://dataviva.info/rais/2012/4mg.show.9/all/all/
 http://dataviva.info/rais/2012/4mg.show.9/178703/all/
 ```
 
-###Locations that Export to Destination
+### Locations that Export to Destination
 |Year|Location|Product|Trade Partner|
 |---|---|---|---|
 |<a href="#data-year">year</a>|<font color="#D14">show</font>|<font color="#1e347b">all</font>|<a href="http://dataviva.info/about/classification/wld/2/">wld_id</a>|
@@ -293,7 +295,7 @@ http://dataviva.info/rais/2012/4mg.show.9/178703/all/
 http://dataviva.info/rais/2012/4mg.show.9/all/aschn/
 ```
 
-###Locations that Export Product to Destination
+### Locations that Export Product to Destination
 |Year|Location|Product|Trade Partner|
 |---|---|---|---|
 |<a href="#data-year">year</a>|<font color="#D14">show</font>|<a href="http://dataviva.info/about/classification/hs/2/">hs_id</a>|<a href="http://dataviva.info/about/classification/wld/2/">wld_id</a>|
@@ -308,9 +310,9 @@ http://dataviva.info/rais/2012/4mg.show.9/all/aschn/
 http://dataviva.info/rais/2012/4mg.show.9/178703/aschn/
 ```
 
-#<a name="hedu-examples" href="#hedu-examples">#</a> Higher Education Examples
+## <a name="hedu-examples" href="#hedu-examples">Higher Education Examples</a>
 
-###Universities in Location
+### Universities in Location
 |Year|Location|University|Course|
 |---|---|---|---|
 |<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/3/">bra_id</a>|<font color="#D14">show</font>|<font color="#1e347b">all</font>|
@@ -325,7 +327,7 @@ http://dataviva.info/rais/2012/4mg.show.9/178703/aschn/
 http://dataviva.info/hedu/2012/4mg/show/all/
 ```
 
-###Courses (majors) Taught at a University
+### Courses (majors) Taught at a University
 |Year|Location|University|Course|
 |---|---|---|---|
 |<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/3/">bra_id</a>|<a href="http://dataviva.info/about/classification/university/5/">university_id</a>|<font color="#D14">show</font>|
@@ -340,7 +342,7 @@ http://dataviva.info/hedu/2012/4mg/show/all/
 http://dataviva.info/hedu/2012/4mg/00575/show/
 ```
 
-###Universities in a Location That Have a Course (Major)
+### Universities in a Location That Have a Course (Major)
 |Year|Location|University|Course|
 |---|---|---|---|
 |<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/3/">bra_id</a>|<font color="#D14">show</font>|<a href="http://dataviva.info/about/classification/course_hedu/6/">course_hedu_id</a>|
@@ -355,9 +357,9 @@ http://dataviva.info/hedu/2012/4mg/00575/show/
 http://dataviva.info/hedu/2012/4mg/show/481C01/
 ```
 
-#<a name="sc-examples" href="#sc-examples">#</a> School Census Examples
+## <a name="sc-examples" href="#sc-examples">School Census Examples</a>
 
-###Courses in Location
+### Courses in Location
 |Year|Location|School|Course|
 |---|---|---|---|
 |<a href="#data-year">year</a>|<a href="http://dataviva.info/about/classification/bra/3/">bra_id</a>|<font color="#D14">show</font>|<font color="#1e347b">all</font>|
@@ -372,7 +374,7 @@ http://dataviva.info/hedu/2012/4mg/show/481C01/
 http://dataviva.info/sc/2012/4mg/all/show/
 ```
 
-#<a name="call-structure-attr" href="#call-structure-attr">#</a> Call Structure (Attr Queries)
+## <a name="call-structure-attr" href="#call-structure-attr">Call Structure (Attr Queries)</a>
 To reduce redundancy in the data queries (shown above), only the IDs of the entities are returned. Thus, the user may be interested in building a lookup dictionary of meta data for any attributes returned by their data query. The Attr API includes the ability to look up individual records (e.g. What is the name for the HS product with the ID 010101?), a filtered set of records (e.g. what are all of the 2 digit HS products?) or all of them. The sample data call structure is shown below:
 
 ```html
@@ -380,9 +382,9 @@ http://dataviva.info/attrs/ATTR_TYPE/ID:OPTIONAL/
 ```
 
 
-#<a name="attr-examples" href="#attr-examples">#</a> Attrs Examples
+## <a name="attr-examples" href="#attr-examples">Attrs Examples</a>
 
-###Brazilian Locations (states, meso regions, planning regions and municipalities)
+### Brazilian Locations (states, meso regions, planning regions and municipalities)
 
 **ATTR_TYPE:**
 
@@ -414,7 +416,7 @@ http://dataviva.info/attrs/bra/4mg.show.9/
 http://dataviva.info/attrs/bra/show.2/
 ```
 
-###Industries (CNAE)
+### Industries (CNAE)
 
 **ATTR_TYPE:**
 
@@ -446,7 +448,7 @@ http://dataviva.info/attrs/cnae/a.show.6/
 http://dataviva.info/attrs/cnae/show.3/
 ```
 
-###Occupations (CBO)
+### Occupations (CBO)
 
 **ATTR_TYPE:**
 
@@ -478,7 +480,7 @@ http://dataviva.info/attrs/cbo/3.show.4/
 http://dataviva.info/attrs/cbo/
 ```
 
-###Products (HS)
+### Products (HS)
 
 **ATTR_TYPE:**
 
@@ -487,7 +489,7 @@ hs
 **Depths:**
 
 |2 Digit|6 Digit|
-|---|---|---|
+|---|---|
 |Section|Position|
 
 **Example**: HS Positions in the Mineral Products Section
@@ -510,7 +512,7 @@ http://dataviva.info/attrs/hs/05.show.6/
 http://dataviva.info/attrs/hs/show.2/
 ```
 
-###Countries (WLD)
+### Countries (WLD)
 
 **ATTR_TYPE:**
 
@@ -542,7 +544,7 @@ http://dataviva.info/attrs/wld/sa.show.5/
 http://dataviva.info/attrs/wld/show.5/
 ```
 
-###Universities (UNIVERSITY)
+### Universities (UNIVERSITY)
 
 **ATTR_TYPE:**
 
@@ -564,7 +566,7 @@ university
 http://dataviva.info/attrs/university/
 ```
 
-###Majors (COURSE_HEDU)
+### Majors (COURSE_HEDU)
 
 **ATTR_TYPE:**
 
@@ -596,7 +598,7 @@ http://dataviva.info/attrs/course_hedu/22.show.6/
 http://dataviva.info/attrs/course_hedu/show.6/
 ```
 
-###Basic Courses (COURSE_SC)
+### Basic Courses (COURSE_SC)
 
 **ATTR_TYPE:**
 
